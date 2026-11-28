@@ -89,7 +89,7 @@ Expanded logging architecture documentation with clearer coverage of default log
 
 I share challenge walkthroughs, original files, and recovered artifacts in my [CTF-Writeups repository](https://github.com/codewithdaniel1/CTF-Writeups). The writeups are readable on GitHub, with links to the rendered pages and the interactive CipherWiki archive on my website.
 
-- [Nov4CTF](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/nov4ctf) — Beyond the Surface, DraftBox AI, and Nonce Leakage.
+- [Nov4CTF (2026)](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/nov4ctf) — Beyond the Surface, DraftBox AI, and Nonce Leakage.
 - [BSidesNYC CTF (2026)](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/bsidesnyc-ctf) — Classified, Bots, and Compromised Source.
 - [JerseyCTF VI (2026)](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/jerseyCTF-vi) — Recovered Signal File, qaStaH nuq, Fix Your Ship, and Relay Artifact TX-7.
 
