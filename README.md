@@ -1,5 +1,11 @@
 # Hi, I'm Daniel! Creator of
 
+## [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse)
+
+I helped build Bilt Pulse at eeg/hack @ Bilt. The prototype helps neighborhood businesses fill slow hours with AI-assisted, time-limited offers that nearby customers can discover, reserve, and pay for.
+
+[Try the live demo](https://bilt-pulse.netlify.app/?view=customer) · [Watch our demo](https://youtu.be/9HJUObbGPak)
+
 ## [Cyber Actor Atlas](https://cyberactoratlas.pages.dev/)
 Cyber Actor Atlas as an open-source map and downloadable dataset for exploring the publicly reported origins of cyber actors. It brings together cybercrime groups, financial fraud actors, crypto-crime actors, darknet market operators, hacktivist collectives, state-linked groups, access brokers, and selected defensive organizations to provide a clearer geographic view of the cyber threat landscape.
 
