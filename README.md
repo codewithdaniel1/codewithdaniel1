@@ -16,7 +16,7 @@ Explainable AML Transaction Monitoring Modeling is a machine learning research p
 
 <a name="cyber-actor-atlas"></a>
 
-## [Cyber Actor Atlas](https://cyberactoratlas.pages.dev/) <sub><sup>· [View on GitHub](https://github.com/codewithdaniel1/CyberActorAtlas)</sup></sub>
+## [Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas) <sub><sup>· [Explore the live atlas](https://cyberactoratlas.pages.dev/)</sup></sub>
 Cyber Actor Atlas as an open-source map and downloadable dataset for exploring the publicly reported origins of cyber actors. It brings together cybercrime groups, financial fraud actors, crypto-crime actors, darknet market operators, hacktivist collectives, state-linked groups, access brokers, and selected defensive organizations to provide a clearer geographic view of the cyber threat landscape.
 
 ## [CyberSLM](https://github.com/codewithdaniel1/CyberSLM)
