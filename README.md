@@ -2,7 +2,7 @@
 
 <a name="bilt-pulse"></a>
 
-## [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) <sub><sup>· [Try the live demo](https://bilt-pulse.netlify.app/?view=customer) · [Watch our demo](https://youtu.be/9HJUObbGPak)</sup></sub>
+## [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) <sub><sup>· [Try the live demo](https://bilt-pulse.netlify.app/?view=customer)</sup></sub>
 
 I helped build Bilt Pulse at eeg/hack @ Bilt. The prototype helps neighborhood businesses fill slow hours with AI-assisted, time-limited offers that nearby customers can discover, reserve, and pay for.
 
