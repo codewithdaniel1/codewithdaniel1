@@ -28,7 +28,9 @@ CyberWorkbench is an open-source cybersecurity toolkit and workspace that brings
 ## [Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection)
 I created this research project to evaluate whether graph-based anomaly detection can improve the identification of post-compromise lateral movement in enterprise authentication logs. Using 180,000 synthetic authentication events across 30 days, I compared a rule-based baseline with a graph-based model using edge novelty, path rarity, and host degree deviation, achieving higher precision and recall with a lower false-positive rate while detecting attack behavior aligned with MITRE ATT&CK T1078 and T1021.
 
-## [Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute)
+<a name="taxi-minute"></a>
+
+## [Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute) <sub><sup>· [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)</sup></sub>
 Taxi-Minute is an end-to-end MLOps project for NYC yellow-taxi trip-time prediction. It checks public TLC trip records, trains and evaluates a LightGBM model against a route-median baseline and the deployed model, then publishes approved updates through GitHub Actions. A browser map lets users enter addresses or drop pins and receive an estimated trip duration.
 
 ## [Explainable Cyber Threat Defense Workbench](https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench)
