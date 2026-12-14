@@ -2,7 +2,7 @@
 
 <a name="bilt-pulse"></a>
 
-## [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) <sub><sup><sub>· [Try the live demo](https://bilt-pulse.netlify.app/?view=customer) · [Watch our demo](https://youtu.be/9HJUObbGPak)</sub></sup></sub>
+## [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) <sub><sup>· [Try the live demo](https://bilt-pulse.netlify.app/?view=customer) · [Watch our demo](https://youtu.be/9HJUObbGPak)</sup></sub>
 
 I helped build Bilt Pulse at eeg/hack @ Bilt. The prototype helps neighborhood businesses fill slow hours with AI-assisted, time-limited offers that nearby customers can discover, reserve, and pay for.
 
@@ -11,7 +11,7 @@ Cyber Actor Atlas as an open-source map and downloadable dataset for exploring t
 
 <a name="noweda"></a>
 
-## [NowEDA](https://github.com/codewithdaniel1/NowEDA) <sub><sup><sub>· [View on PyPI](https://pypi.org/project/noweda/)</sub></sup></sub>
+## [NowEDA](https://github.com/codewithdaniel1/NowEDA) <sub><sup>· [View on PyPI](https://pypi.org/project/noweda/)</sup></sub>
 NowEDA, an open-source Python library that makes exploratory data analysis faster and more accessible for users who may not specialize in data science. Built around DataFrames, it helps users load datasets, generate summaries and insights, evaluate data quality, and detect patterns such as missing values, outliers, encoded fields, and potentially sensitive information with minimal setup.
 
 ## [CyberSLM](https://github.com/codewithdaniel1/CyberSLM)
