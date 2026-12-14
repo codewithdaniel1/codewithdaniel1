@@ -6,15 +6,18 @@
 
 I helped build Bilt Pulse at eeg/hack @ Bilt. The prototype helps neighborhood businesses fill slow hours with AI-assisted, time-limited offers that nearby customers can discover, reserve, and pay for.
 
-<a name="cyber-actor-atlas"></a>
-
-## [Cyber Actor Atlas](https://cyberactoratlas.pages.dev/) <sub><sup>· [View on GitHub](https://github.com/codewithdaniel1/CyberActorAtlas)</sup></sub>
-Cyber Actor Atlas as an open-source map and downloadable dataset for exploring the publicly reported origins of cyber actors. It brings together cybercrime groups, financial fraud actors, crypto-crime actors, darknet market operators, hacktivist collectives, state-linked groups, access brokers, and selected defensive organizations to provide a clearer geographic view of the cyber threat landscape.
-
 <a name="noweda"></a>
 
 ## [NowEDA](https://github.com/codewithdaniel1/NowEDA) <sub><sup>· [View on PyPI](https://pypi.org/project/noweda/)</sup></sub>
 NowEDA, an open-source Python library that makes exploratory data analysis faster and more accessible for users who may not specialize in data science. Built around DataFrames, it helps users load datasets, generate summaries and insights, evaluate data quality, and detect patterns such as missing values, outliers, encoded fields, and potentially sensitive information with minimal setup.
+
+## [Explainable AML Transaction Monitoring Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring)
+Explainable AML Transaction Monitoring Modeling is a machine learning research project focused on improving suspicious transaction detection while maintaining model transparency and interpretability. Using financial transaction data, the project compares Logistic Regression, XGBoost with SHAP, and Explainable Boosting Machines (EBM) to evaluate predictive performance and explainability. It explores historical transaction patterns, customer behavior, and feature engineering using time-based validation, precision-recall metrics, and feature importance analysis to investigate how explainable AI can support more effective anti-money laundering transaction monitoring.
+
+<a name="cyber-actor-atlas"></a>
+
+## [Cyber Actor Atlas](https://cyberactoratlas.pages.dev/) <sub><sup>· [View on GitHub](https://github.com/codewithdaniel1/CyberActorAtlas)</sup></sub>
+Cyber Actor Atlas as an open-source map and downloadable dataset for exploring the publicly reported origins of cyber actors. It brings together cybercrime groups, financial fraud actors, crypto-crime actors, darknet market operators, hacktivist collectives, state-linked groups, access brokers, and selected defensive organizations to provide a clearer geographic view of the cyber threat landscape.
 
 ## [CyberSLM](https://github.com/codewithdaniel1/CyberSLM)
 CyberSLM is a lightweight local small language model environment designed specifically for cybersecurity tasks. The project focuses on running cybersecurity-focused models locally for activities such as security analysis, CTF problem solving, vulnerability research, log analysis, and technical assistance while keeping data and model interactions on the user's own machine.
@@ -24,9 +27,6 @@ CyberWorkbench is an open-source cybersecurity toolkit and workspace that brings
 
 ## [Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection)
 I created this research project to evaluate whether graph-based anomaly detection can improve the identification of post-compromise lateral movement in enterprise authentication logs. Using 180,000 synthetic authentication events across 30 days, I compared a rule-based baseline with a graph-based model using edge novelty, path rarity, and host degree deviation, achieving higher precision and recall with a lower false-positive rate while detecting attack behavior aligned with MITRE ATT&CK T1078 and T1021.
-
-## [Explainable AML Transaction Monitoring Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring)
-Explainable AML Transaction Monitoring Modeling is a machine learning research project focused on improving suspicious transaction detection while maintaining model transparency and interpretability. Using financial transaction data, the project compares Logistic Regression, XGBoost with SHAP, and Explainable Boosting Machines (EBM) to evaluate predictive performance and explainability. It explores historical transaction patterns, customer behavior, and feature engineering using time-based validation, precision-recall metrics, and feature importance analysis to investigate how explainable AI can support more effective anti-money laundering transaction monitoring.
 
 ## [Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute)
 Taxi-Minute is an end-to-end MLOps project for NYC yellow-taxi trip-time prediction. It checks public TLC trip records, trains and evaluates a LightGBM model against a route-median baseline and the deployed model, then publishes approved updates through GitHub Actions. A browser map lets users enter addresses or drop pins and receive an estimated trip duration.
