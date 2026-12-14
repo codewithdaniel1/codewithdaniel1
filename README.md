@@ -19,6 +19,11 @@ Explainable AML Transaction Monitoring Modeling is a machine learning research p
 ## [Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas) <sub><sup>· [Explore the live atlas](https://cyberactoratlas.pages.dev/)</sup></sub>
 Cyber Actor Atlas as an open-source map and downloadable dataset for exploring the publicly reported origins of cyber actors. It brings together cybercrime groups, financial fraud actors, crypto-crime actors, darknet market operators, hacktivist collectives, state-linked groups, access brokers, and selected defensive organizations to provide a clearer geographic view of the cyber threat landscape.
 
+<a name="taxi-minute"></a>
+
+## [Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute) <sub><sup>· [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)</sup></sub>
+Taxi-Minute is an end-to-end MLOps project for NYC yellow-taxi trip-time prediction. It checks public TLC trip records, trains and evaluates a LightGBM model against a route-median baseline and the deployed model, then publishes approved updates through GitHub Actions. A browser map lets users enter addresses or drop pins and receive an estimated trip duration.
+
 ## [CyberSLM](https://github.com/codewithdaniel1/CyberSLM)
 CyberSLM is a lightweight local small language model environment designed specifically for cybersecurity tasks. The project focuses on running cybersecurity-focused models locally for activities such as security analysis, CTF problem solving, vulnerability research, log analysis, and technical assistance while keeping data and model interactions on the user's own machine.
 
@@ -27,11 +32,6 @@ CyberWorkbench is an open-source cybersecurity toolkit and workspace that brings
 
 ## [Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection)
 I created this research project to evaluate whether graph-based anomaly detection can improve the identification of post-compromise lateral movement in enterprise authentication logs. Using 180,000 synthetic authentication events across 30 days, I compared a rule-based baseline with a graph-based model using edge novelty, path rarity, and host degree deviation, achieving higher precision and recall with a lower false-positive rate while detecting attack behavior aligned with MITRE ATT&CK T1078 and T1021.
-
-<a name="taxi-minute"></a>
-
-## [Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute) <sub><sup>· [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)</sup></sub>
-Taxi-Minute is an end-to-end MLOps project for NYC yellow-taxi trip-time prediction. It checks public TLC trip records, trains and evaluates a LightGBM model against a route-median baseline and the deployed model, then publishes approved updates through GitHub Actions. A browser map lets users enter addresses or drop pins and receive an estimated trip duration.
 
 ## [Explainable Cyber Threat Defense Workbench](https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench)
 An open-world network-flow triage benchmark on UNSW-NB15. It withholds one attack category from training at a time and compares known-risk scoring, normal-only novelty ranking, and a 75/25 two-lane queue at equal review budgets. The analysis measures held-out-category recall, known-category recall, precision, and benign review volume, with an interpretable XGBoost example.
