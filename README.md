@@ -4,7 +4,7 @@
 
 ## [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) <sub><sup>· [Try the live demo](https://bilt-pulse.netlify.app/?view=customer)</sup></sub>
 
-I came up with the idea for Bilt Pulse and led engineering for the prototype at eeg/hack @ Bilt. The prototype helps neighborhood businesses fill slow hours with AI-assisted, time-limited offers that nearby customers can discover, reserve, and pay for.
+At eeg/hack @ Bilt, I came up with the idea for Bilt Pulse and led engineering on our team. We built a prototype that helps neighborhood shops fill slow hours with AI-assisted, time-limited offers. Merchants can use a sales dashboard to decide when to run a promotion. Nearby customers can find offers on a map, reserve them, and pay in the app.
 
 <a name="noweda"></a>
 
