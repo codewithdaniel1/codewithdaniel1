@@ -48,9 +48,6 @@ Cyber Actor Atlas as an open-source map and downloadable dataset for exploring t
 Taxi-Minute is an end-to-end MLOps project for NYC yellow-taxi trip-time prediction. It checks public TLC trip records, trains and evaluates a LightGBM model against a route-median baseline and the deployed model, then publishes approved updates through GitHub Actions. A browser map lets users enter addresses or drop pins and receive an estimated trip duration.
 
 [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)
-
-## Security Tools and Research
-
 ### [CyberSLM](https://github.com/codewithdaniel1/CyberSLM)
 CyberSLM is a lightweight local small language model environment designed specifically for cybersecurity tasks. The project focuses on running cybersecurity-focused models locally for activities such as security analysis, CTF problem solving, vulnerability research, log analysis, and technical assistance while keeping data and model interactions on the user's own machine.
 
