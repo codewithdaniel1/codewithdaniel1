@@ -2,7 +2,7 @@
 
 **Artificial Intelligence · Quantitative Analytics · Cybersecurity**
 
-[Explore my portfolio](https://codewithdaniel1.github.io/)
+[![Explore my portfolio](https://img.shields.io/badge/Explore%20my%20portfolio%20%E2%86%97-163A5F?style=for-the-badge)](https://codewithdaniel1.github.io/)
 
 [Projects](#projects) · [NYU Research](#nyu-research-lab-contributions) · [CTF Writeups](#ctf-writeups) · [Open Source](#open-source-contributions) · [Tech Stack](#tech-stack)
 
