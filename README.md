@@ -6,51 +6,15 @@
 
 ## Projects
 
-<a name="bilt-pulse"></a>
-
-### [Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse)
-
-Bilt Pulse is an AI-powered neighborhood commerce platform designed to help small businesses attract customers during slow hours. Developed during eeg/hack at Bilt’s New York City headquarters, the application analyzes sales patterns and recommends time-limited promotions to drive foot traffic. It integrates with Bilt’s Member MCP for authentication and rewards information, while enabling customers to discover nearby offers through an interactive 3D map, reserve items, and check out using Bilt Checkout.
-
-[Try the live demo](https://bilt-pulse.netlify.app/?view=customer)
-
-<a name="noweda"></a>
-
-### [NowEDA](https://github.com/codewithdaniel1/NowEDA)
-
-NowEDA, an open-source Python library that makes exploratory data analysis faster and more accessible for users who may not specialize in data science. Built around DataFrames, it helps users load datasets, generate summaries and insights, evaluate data quality, and detect patterns such as missing values, outliers, encoded fields, and potentially sensitive information with minimal setup.
-
-[View on PyPI](https://pypi.org/project/noweda/)
-
-### [AML Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring)
-This research project applies explainable machine learning to anti-money laundering (AML) transaction monitoring to improve suspicious transaction detection while keeping model decisions interpretable. Using financial transaction data, the project compares Logistic Regression, XGBoost with SHAP, and Explainable Boosting Machines (EBM) to evaluate predictive performance and explainability. It explores historical transaction patterns, customer behavior, and feature engineering using time-based validation, precision-recall metrics, and feature importance analysis to investigate how explainable AI can support more effective anti-money laundering transaction monitoring.
-
-<a name="cyber-actor-atlas"></a>
-
-### [Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas)
-
-Cyber Actor Atlas as an open-source map and downloadable dataset for exploring the publicly reported origins of cyber actors. It brings together cybercrime groups, financial fraud actors, crypto-crime actors, darknet market operators, hacktivist collectives, state-linked groups, access brokers, and selected defensive organizations to provide a clearer geographic view of the cyber threat landscape.
-
-[Explore the live atlas](https://cyberactoratlas.pages.dev/)
-
-<a name="taxi-minute"></a>
-
-### [Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute)
-
-Taxi-Minute is an end-to-end MLOps project for NYC yellow-taxi trip-time prediction. It checks public TLC trip records, trains and evaluates a LightGBM model against a route-median baseline and the deployed model, then publishes approved updates through GitHub Actions. A browser map lets users enter addresses or drop pins and receive an estimated trip duration.
-
-[Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)
-### [CyberSLM](https://github.com/codewithdaniel1/CyberSLM)
-CyberSLM is a lightweight local small language model environment designed specifically for cybersecurity tasks. The project focuses on running cybersecurity-focused models locally for activities such as security analysis, CTF problem solving, vulnerability research, log analysis, and technical assistance while keeping data and model interactions on the user's own machine.
-
-### [CyberWorkbench](https://github.com/codewithdaniel1/CyberWorkbench)
-CyberWorkbench is an open-source cybersecurity toolkit and workspace that brings commonly used security utilities into a single interface. The project is designed to simplify workflows involving encoding and decoding, cryptography, data transformation, file analysis, network utilities, and other tasks frequently used by cybersecurity researchers, analysts, and CTF participants.
-
-### [Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection)
-I created this research project to evaluate whether graph-based anomaly detection can improve the identification of post-compromise lateral movement in enterprise authentication logs. Using 180,000 synthetic authentication events across 30 days, I compared a rule-based baseline with a graph-based model using edge novelty, path rarity, and host degree deviation, achieving higher precision and recall with a lower false-positive rate while detecting attack behavior aligned with MITRE ATT&CK T1078 and T1021.
-
-### [Explainable Cyber Threat Defense Workbench](https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench)
-An open-world network-flow triage benchmark on UNSW-NB15. It withholds one attack category from training at a time and compares known-risk scoring, normal-only novelty ranking, and a 75/25 two-lane queue at equal review budgets. The analysis measures held-out-category recall, known-category recall, precision, and benign review volume, with an interpretable XGBoost example.
+- <a name="bilt-pulse"></a>[Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) — Built at eeg/hack at Bilt HQ. Uses sales data and Bilt’s Member MCP to help neighborhood shops fill slow hours with time-limited offers. [Try the live demo](https://bilt-pulse.netlify.app/?view=customer)
+- <a name="noweda"></a>[NowEDA](https://github.com/codewithdaniel1/NowEDA) — A pandas extension for profiling datasets, spotting data quality issues, and choosing a first model. [View on PyPI](https://pypi.org/project/noweda/)
+- [AML Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring) — Compares three models for prioritizing transactions for anti-money laundering review.
+- <a name="cyber-actor-atlas"></a>[Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas) — An interactive map and downloadable dataset of publicly reported cyber actor origins. [Explore the live atlas](https://cyberactoratlas.pages.dev/)
+- <a name="taxi-minute"></a>[Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute) — Estimates NYC taxi trip times in the browser with a LightGBM model trained on public TLC records. [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)
+- [CyberSLM](https://github.com/codewithdaniel1/CyberSLM) — A local environment for running small language models for cybersecurity analysis.
+- [CyberWorkbench](https://github.com/codewithdaniel1/CyberWorkbench) — A toolkit for file analysis, encoding, cryptography, and network utilities.
+- [Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection) — Evaluates graph-based anomaly detection on enterprise authentication data.
+- [Explainable Cyber Threat Defense Workbench](https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench) — Compares ways to prioritize known and unfamiliar network threats under a fixed review budget.
 
 ## NYU Research Lab Contributions
 
@@ -67,7 +31,10 @@ I share challenge walkthroughs, original files, and recovered artifacts in my [C
 
 ## Open Source Contributions
 
-I contribute to open-source projects across Python, data analytics, cybersecurity, developer tooling, and technical documentation.
+[Conda](https://github.com/conda/conda) · [Docker](https://github.com/docker/docs) · [OpenCTI](https://github.com/OpenCTI-Platform/opencti) · [PyPI Warehouse](https://github.com/pypi/warehouse) · [OWASP](https://github.com/OWASP/CheatSheetSeries) · [Kibana](https://github.com/elastic/kibana) · [JupyterLab](https://github.com/jupyterlab/jupyterlab) · [Apache Airflow](https://github.com/apache/airflow)
+
+<details>
+<summary>Contribution details and pull requests</summary>
 
 ### ![Conda](https://img.shields.io/badge/Conda-44A833?style=flat&logo=anaconda&logoColor=white) conda/conda
 
@@ -120,7 +87,17 @@ Expanded logging architecture documentation with clearer coverage of default log
 
 - **Merged PRs** · [`#70842`](https://github.com/apache/airflow/pull/70842)
 
+</details>
+
 ## Tech Stack
+
+- **Languages** · Python, SQL, R, JavaScript
+- **Machine learning & analytics** · pandas, scikit-learn, PyTorch, Tableau
+- **Data & infrastructure** · Spark, Databricks, Snowflake, AWS, Docker
+- **Security** · OpenCTI, Kibana, Splunk
+
+<details>
+<summary>Full toolkit and GitHub stats</summary>
 
 ### Languages & app development
 
@@ -154,9 +131,11 @@ Expanded logging architecture documentation with clearer coverage of default log
 
 ![AML / AFC analytics](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/aml-afc-analytics.svg) ![transaction monitoring](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/transaction-monitoring.svg) ![fraud analytics](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/fraud-analytics.svg) ![credit card fraud](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/credit-card-fraud.svg) ![fraud investigations](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/fraud-investigations.svg) ![sanctions analytics](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/sanctions-analytics.svg) ![suspicious activity reporting](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/suspicious-activity-reporting.svg) ![operational risk](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/operational-risk.svg) ![fintech risk analytics](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/fintech-risk-analytics.svg) ![compliance technology](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/compliance-technology.svg) ![trust & safety intelligence](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/trust-safety-intelligence.svg) ![product oversight](https://raw.githubusercontent.com/codewithdaniel1/codewithdaniel1/ef75427d609802fcb2ddc10d4083412d1c850863/assets/tech-stack/product-oversight.svg)
 
-## GitHub Stats
+### GitHub Stats
 
 ![GitHub top languages chart](https://github-readme-stats.shion.dev/api/top-langs/?username=codewithdaniel1&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+</details>
 
 ## Socials
 
