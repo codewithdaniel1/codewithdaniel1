@@ -1,7 +1,8 @@
 # Hi, I'm Daniel!
 
-**[Check out my personal website](https://codewithdaniel1.github.io/)**<br>
-Artificial Intelligence · Quantitative Analytics · Cybersecurity
+**Artificial Intelligence · Quantitative Analytics · Cybersecurity**
+
+[Explore my portfolio](https://codewithdaniel1.github.io/)
 
 [Projects](#projects) · [NYU Research](#nyu-research-lab-contributions) · [CTF Writeups](#ctf-writeups) · [Open Source](#open-source-contributions) · [Tech Stack](#tech-stack)
 
