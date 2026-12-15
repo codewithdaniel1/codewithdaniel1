@@ -2,9 +2,7 @@
 
 **Artificial Intelligence · Quantitative Analytics · Cybersecurity**
 
-[Explore my portfolio](https://codewithdaniel1.github.io/)
-
-[Projects](#projects) · [NYU Research](#nyu-research-lab-contributions) · [CTF Writeups](#ctf-writeups) · [Open Source](#open-source-contributions) · [Tech Stack](#tech-stack)
+[Explore my Website](https://codewithdaniel1.github.io/)
 
 ## Projects
 
