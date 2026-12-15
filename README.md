@@ -1,13 +1,10 @@
-<p align="center">
-  <img src="https://codewithdaniel1.github.io/assets/portfolio-preview.png?v=2" alt="dp. monogram on a blue pixel-wave background" width="450">
-</p>
-
 <h1 align="center">Hi, I'm Daniel!</h1>
+
+<p align="center"><a href="https://codewithdaniel1.github.io/">Check out my personal website</a></p>
 
 <p align="center"><strong>Artificial Intelligence · Quantitative Analytics · Cybersecurity</strong></p>
 
 <p align="center">
-  <a href="https://codewithdaniel1.github.io/">Portfolio</a> ·
   <a href="#projects">Projects</a> ·
   <a href="#nyu-research-lab-contributions">NYU Research</a> ·
   <a href="#ctf-writeups">CTF Writeups</a> ·
