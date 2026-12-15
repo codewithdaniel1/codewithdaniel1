@@ -1,7 +1,8 @@
 # Hi, I'm Daniel!
 
-**[Check out my personal website](https://codewithdaniel1.github.io/)**<br>
-Artificial Intelligence · Quantitative Analytics · Cybersecurity
+[![Check out my personal website](https://img.shields.io/badge/Check%20out%20my%20personal%20website-173B63?style=flat)](https://codewithdaniel1.github.io/)
+
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-643A91?style=flat) ![Quantitative Analytics](https://img.shields.io/badge/Quantitative%20Analytics-1D4E89?style=flat) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-17665C?style=flat)
 
 [Projects](#projects) · [NYU Research](#nyu-research-lab-contributions) · [CTF Writeups](#ctf-writeups) · [Open Source](#open-source-contributions) · [Tech Stack](#tech-stack)
 
