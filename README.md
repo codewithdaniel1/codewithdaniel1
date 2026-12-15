@@ -1,8 +1,9 @@
-<a href="https://codewithdaniel1.github.io/"><img src="assets/profile-header.svg" width="100%" alt="Hi, I'm Daniel! Check out my personal website"></a>
+# Hi, I'm Daniel!
 
-<p align="center"><strong>Artificial Intelligence · Quantitative Analytics · Cybersecurity</strong></p>
+**[Check out my personal website](https://codewithdaniel1.github.io/)**<br>
+Artificial Intelligence · Quantitative Analytics · Cybersecurity
 
-<p align="center"><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#nyu-research-lab-contributions">NYU Research</a> &nbsp;·&nbsp; <a href="#ctf-writeups">CTF Writeups</a> &nbsp;·&nbsp; <a href="#open-source-contributions">Open Source</a> &nbsp;·&nbsp; <a href="#tech-stack">Tech Stack</a></p>
+[Projects](#projects) · [NYU Research](#nyu-research-lab-contributions) · [CTF Writeups](#ctf-writeups) · [Open Source](#open-source-contributions) · [Tech Stack](#tech-stack)
 
 ## Projects
 
