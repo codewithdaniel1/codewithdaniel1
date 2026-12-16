@@ -100,7 +100,7 @@ Expanded logging architecture documentation with clearer coverage of default log
 - **Security** · OpenCTI, Kibana, Splunk
 
 <details>
-<summary>Full toolkit and GitHub stats</summary>
+<summary>Full toolkit</summary>
 
 ### Languages & app development
 
