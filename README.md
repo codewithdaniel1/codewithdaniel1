@@ -1,33 +1,36 @@
 # Hi, I'm Daniel!
 
-**Artificial Intelligence · Quantitative Analytics · Cybersecurity**
+I build software and models across AI, quantitative analytics, and cybersecurity. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
-[Explore my Website](https://codewithdaniel1.github.io/)
+[Personal website](https://codewithdaniel1.github.io/) · [LinkedIn](https://linkedin.com/in/d-p-) · [NYU OSIRIS Lab](https://osiris.cyber.nyu.edu/members/)
 
 ## Projects
 
-- <a name="bilt-pulse"></a>[Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse) — Built at eeg/hack at Bilt HQ. Uses sales data and Bilt’s Member MCP to help neighborhood shops fill slow hours with time-limited offers. [Try the live demo](https://bilt-pulse.netlify.app/?view=customer)
-- <a name="noweda"></a>[NowEDA](https://github.com/codewithdaniel1/NowEDA) — A pandas extension for profiling datasets, spotting data quality issues, and choosing a first model. [View on PyPI](https://pypi.org/project/noweda/)
-- [AML Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring) — Compares three models for prioritizing transactions for anti-money laundering review.
-- <a name="cyber-actor-atlas"></a>[Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas) — An interactive map and downloadable dataset of publicly reported cyber actor origins. [Explore the live atlas](https://cyberactoratlas.pages.dev/)
-- <a name="taxi-minute"></a>[Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute) — Estimates NYC taxi trip times in the browser with a LightGBM model trained on public TLC records. [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/)
-- [CyberSLM](https://github.com/codewithdaniel1/CyberSLM) — A local environment for running small language models for cybersecurity analysis.
-- [CyberWorkbench](https://github.com/codewithdaniel1/CyberWorkbench) — A toolkit for file analysis, encoding, cryptography, and network utilities.
-- [Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection) — Evaluates graph-based anomaly detection on enterprise authentication data.
-- [Explainable Cyber Threat Defense Workbench](https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench) — Compares ways to prioritize known and unfamiliar network threats under a fixed review budget.
+| Project | What it does |
+| --- | --- |
+| <a name="bilt-pulse"></a>**[Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse)** | Helps neighborhood shops use sales data and Bilt’s Member MCP to launch time-limited offers during slow hours. Built at eeg/hack at Bilt HQ. <br>[Try the live demo](https://bilt-pulse.netlify.app/?view=customer) |
+| <a name="noweda"></a>**[NowEDA](https://github.com/codewithdaniel1/NowEDA)** | A pandas extension for profiling datasets, spotting data quality issues, and choosing a first model. <br>[View on PyPI](https://pypi.org/project/noweda/) |
+| **[AML Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring)** | Compares three models for deciding which transactions to prioritize for anti-money laundering review. |
+| <a name="cyber-actor-atlas"></a>**[Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas)** | Maps publicly reported cyber actor origins and offers a downloadable dataset. [Explore the live atlas](https://cyberactoratlas.pages.dev/) |
+| <a name="taxi-minute"></a>**[Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute)** | Estimates NYC yellow taxi trip times in the browser with LightGBM and public TLC data. [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/) |
+| **[CyberSLM](https://github.com/codewithdaniel1/CyberSLM)** | Runs small language models locally for cybersecurity analysis. |
+| **[CyberWorkbench](https://github.com/codewithdaniel1/CyberWorkbench)** | Brings file analysis, encoding, cryptography, and network utilities into one workspace. |
+| **[Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection)** | Evaluates graph-based anomaly detection on enterprise authentication data. |
+| **[Explainable Cyber Threat Defense Workbench](https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench)** | Compares how to prioritize known and unfamiliar network threats with a fixed review budget. |
 
-## NYU Research Lab Contributions
+## Research & competitions
 
-- [**NYU OSIRIS Lab**](https://osiris.cyber.nyu.edu) — Contributed to private research lab repositories supporting cybersecurity research, CTF infrastructure, AI evaluation workflows, Official NYU tooling, and internal lab tooling.
-- **NYUSEC Team** - Competitor on the NYU Security CTF Team on [CTF Time](https://ctftime.org/team/439).
+- **[NYU OSIRIS Research Lab](https://osiris.cyber.nyu.edu)** — Cybersecurity research, AI evaluation, CTF infrastructure, and tools for NYU and the lab.
+- **[NYUSEC](https://ctftime.org/team/439)** — I compete with NYU’s CTF team and publish [challenge writeups](https://github.com/codewithdaniel1/CTF-Writeups) with original files and recovered artifacts. The repository links to rendered walkthroughs and the interactive CipherWiki archive.
 
-## CTF Writeups
-
-I share challenge walkthroughs, original files, and recovered artifacts in my [CTF-Writeups repository](https://github.com/codewithdaniel1/CTF-Writeups). The writeups are readable on GitHub, with links to the rendered pages and the interactive CipherWiki archive on my website.
+<details>
+<summary>Browse writeups by event</summary>
 
 - [Nov4CTF](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/nov4ctf) — Beyond the Surface, DraftBox AI, and Nonce Leakage.
 - [BSidesNYC CTF](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/bsidesnyc-ctf) — Classified, Bots, and Compromised Source.
 - [JerseyCTF VI](https://github.com/codewithdaniel1/CTF-Writeups/tree/main/writeups/2026/jerseyCTF-vi) — Recovered Signal File, qaStaH nuq, Fix Your Ship, and Relay Artifact TX-7.
+
+</details>
 
 ## Open Source Contributions
 
@@ -136,9 +139,3 @@ Expanded logging architecture documentation with clearer coverage of default log
 ![GitHub top languages chart](https://github-readme-stats.shion.dev/api/top-langs/?username=codewithdaniel1&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 </details>
-
-## Socials
-
-[![Personal Website](https://img.shields.io/badge/Personal%20Website-234F7E?style=flat)](https://codewithdaniel1.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/d-p-) 
-[![NYU OSIRIS Lab](https://img.shields.io/badge/NYU%20OSIRIS%20Lab-57068C?style=flat&logoColor=white)](https://osiris.cyber.nyu.edu/members/)
