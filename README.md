@@ -98,7 +98,7 @@ Expanded logging architecture documentation with clearer coverage of default log
 - **Languages** · Python, SQL, R, JavaScript
 - **Machine learning & analytics** · pandas, scikit-learn, PyTorch, Tableau
 - **Data & infrastructure** · Spark, Databricks, Snowflake, AWS, Docker
-- **Security** · OpenCTI, Kibana, Splunk
+- **Cybersecurity** · OpenCTI, Kibana, Splunk
 - **Trust & Security** · Digital fraud, rewards fraud, fraud investigations
 
 <details>
