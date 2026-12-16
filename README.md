@@ -1,6 +1,6 @@
 # Hi, I'm Daniel!
 
-I build software and models across AI, quantitative analytics, and cybersecurity. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
+I lead technical and analytical work across AI, quantitative analytics, and cybersecurity, building software and models that address complex problems. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
 [Personal website](https://codewithdaniel1.github.io/) · [LinkedIn](https://linkedin.com/in/d-p-) · [NYU OSIRIS Lab](https://osiris.cyber.nyu.edu/members/)
 
@@ -11,8 +11,8 @@ I build software and models across AI, quantitative analytics, and cybersecurity
 | <a name="bilt-pulse"></a>**[Bilt Pulse](https://github.com/codewithdaniel1/bilt-pulse)** | Helps neighborhood shops use sales data and Bilt’s Member MCP to launch time-limited offers during slow hours. Built at eeg/hack at Bilt HQ. <br>[Try the live demo](https://bilt-pulse.netlify.app/?view=customer) |
 | <a name="noweda"></a>**[NowEDA](https://github.com/codewithdaniel1/NowEDA)** | A pandas extension for profiling datasets, spotting data quality issues, and choosing a first model. <br>[View on PyPI](https://pypi.org/project/noweda/) |
 | **[AML Modeling](https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring)** | Compares three models for deciding which transactions to prioritize for anti-money laundering review. |
-| <a name="cyber-actor-atlas"></a>**[Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas)** | Maps publicly reported cyber actor origins and offers a downloadable dataset. [Explore the live atlas](https://cyberactoratlas.pages.dev/) |
-| <a name="taxi-minute"></a>**[Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute)** | Estimates NYC yellow taxi trip times in the browser with LightGBM and public TLC data. [Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/) |
+| <a name="cyber-actor-atlas"></a>**[Cyber Actor Atlas](https://github.com/codewithdaniel1/CyberActorAtlas)** | Maps publicly reported cyber actor origins and offers a downloadable dataset. <br>[Explore the live atlas](https://cyberactoratlas.pages.dev/) |
+| <a name="taxi-minute"></a>**[Taxi-Minute](https://github.com/codewithdaniel1/taxi-minute)** | Estimates NYC yellow taxi trip times in the browser with LightGBM and public TLC data. <br>[Try Taxi-Minute](https://codewithdaniel1.github.io/taxi-minute/) |
 | **[CyberSLM](https://github.com/codewithdaniel1/CyberSLM)** | Runs small language models locally for cybersecurity analysis. |
 | **[CyberWorkbench](https://github.com/codewithdaniel1/CyberWorkbench)** | Brings file analysis, encoding, cryptography, and network utilities into one workspace. |
 | **[Graph-Based Lateral Movement Detection](https://github.com/codewithdaniel1/lateral-movement-detection)** | Evaluates graph-based anomaly detection on enterprise authentication data. |
@@ -22,6 +22,7 @@ I build software and models across AI, quantitative analytics, and cybersecurity
 
 - **[NYU OSIRIS Research Lab](https://osiris.cyber.nyu.edu)** — Cybersecurity research, AI evaluation, CTF infrastructure, and tools for NYU and the lab.
 - **[NYUSEC](https://ctftime.org/team/439)** — I compete with NYU’s CTF team and publish [challenge writeups](https://github.com/codewithdaniel1/CTF-Writeups) with original files and recovered artifacts. The repository links to rendered walkthroughs and the interactive CipherWiki archive.
+- **Competition results** — First place with NYUSEC at ISACA CTF and first place with CyberMade in the ISACA Global Cybersecurity Case Study Competition.
 
 <details>
 <summary>Browse writeups by event</summary>
