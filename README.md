@@ -2,7 +2,7 @@
 
 I lead technical and analytical work across AI, quantitative analytics, and cybersecurity, building software and models that address complex problems. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
-[Personal website](https://codewithdaniel1.github.io/) · [LinkedIn](https://linkedin.com/in/d-p-) · [NYU OSIRIS Lab](https://osiris.cyber.nyu.edu/members/)
+<a href="https://codewithdaniel1.github.io/"><img src="assets/profile-links/website.svg" width="16" height="16" alt=""> Personal website</a> &nbsp;&nbsp; <a href="https://linkedin.com/in/d-p-"><img src="assets/profile-links/linkedin.svg" width="16" height="16" alt=""> LinkedIn</a> &nbsp;&nbsp; <a href="https://osiris.cyber.nyu.edu/members/"><img src="assets/profile-links/lab.svg" width="16" height="16" alt=""> NYU OSIRIS Lab</a>
 
 ## Projects
 
