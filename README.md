@@ -44,52 +44,49 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 Updated Conda documentation across package specifications, environment management, shell activation, authenticated channels, channel concepts, and command-line usage.
 
-- **Merged PRs** · [`#16465`](https://github.com/conda/conda/pull/16465) · [`#16476`](https://github.com/conda/conda/pull/16476) · [`#16478`](https://github.com/conda/conda/pull/16478) · [`#16483`](https://github.com/conda/conda/pull/16483) · [`#16484`](https://github.com/conda/conda/pull/16484) · [`#16485`](https://github.com/conda/conda/pull/16485) · [`#16499`](https://github.com/conda/conda/pull/16499) · [`#16599`](https://github.com/conda/conda/pull/16599) · [`#16628`](https://github.com/conda/conda/pull/16628)
+- **PR** · [`#16465`](https://github.com/conda/conda/pull/16465) · [`#16476`](https://github.com/conda/conda/pull/16476) · [`#16478`](https://github.com/conda/conda/pull/16478) · [`#16483`](https://github.com/conda/conda/pull/16483) · [`#16484`](https://github.com/conda/conda/pull/16484) · [`#16485`](https://github.com/conda/conda/pull/16485) · [`#16499`](https://github.com/conda/conda/pull/16499) · [`#16599`](https://github.com/conda/conda/pull/16599) · [`#16628`](https://github.com/conda/conda/pull/16628)
 
 ### ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) docker/docs
 
 Clarified Docker documentation related to container restart behavior, NVIDIA GPU access, and OCI and Docker exporter output formats.
 
-- **Merged PRs** · [`#25689`](https://github.com/docker/docs/pull/25689)
-- **Open PRs** · [`#25690`](https://github.com/docker/docs/pull/25690) · [`#25698`](https://github.com/docker/docs/pull/25698)
+- **PR** · [`#25689`](https://github.com/docker/docs/pull/25689) · [`#25690`](https://github.com/docker/docs/pull/25690) · [`#25698`](https://github.com/docker/docs/pull/25698)
 
 ### ![OpenCTI](https://img.shields.io/badge/OpenCTI-111111?style=flat&logo=opencti&logoColor=white) OpenCTI-Platform/opencti
 
 Improved OpenCTI documentation and Python client examples across data ingestion, STIX object handling, storage performance, and observable creation workflows.
 
-- **Merged PRs** · [`#17460`](https://github.com/OpenCTI-Platform/opencti/pull/17460) · [`#17483`](https://github.com/OpenCTI-Platform/opencti/pull/17483)
-- **Open PRs** · [`#17482`](https://github.com/OpenCTI-Platform/opencti/pull/17482) · [`#17484`](https://github.com/OpenCTI-Platform/opencti/pull/17484)
+- **PR** · [`#17460`](https://github.com/OpenCTI-Platform/opencti/pull/17460) · [`#17483`](https://github.com/OpenCTI-Platform/opencti/pull/17483) · [`#17482`](https://github.com/OpenCTI-Platform/opencti/pull/17482) · [`#17484`](https://github.com/OpenCTI-Platform/opencti/pull/17484)
 
 ### ![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=flat&logo=pypi&logoColor=white) pypi/warehouse
 
 Improved PyPI documentation covering organization accounts, API token authentication, Twine credential handling, keyring integration, and Trusted Publishing.
 
-- **Merged PRs** · [`#20346`](https://github.com/pypi/warehouse/pull/20346) · [`#20352`](https://github.com/pypi/warehouse/pull/20352)
+- **PR** · [`#20346`](https://github.com/pypi/warehouse/pull/20346) · [`#20352`](https://github.com/pypi/warehouse/pull/20352)
 
 ### ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white) OWASP/CheatSheetSeries
 
 Improved language consistency and US English usage across multiple OWASP security cheat sheets.
 
-- **Merged PRs** · [`#2316`](https://github.com/OWASP/CheatSheetSeries/pull/2316) · [`#2333`](https://github.com/OWASP/CheatSheetSeries/pull/2333) · [`#2334`](https://github.com/OWASP/CheatSheetSeries/pull/2334) · [`#2335`](https://github.com/OWASP/CheatSheetSeries/pull/2335) · [`#2338`](https://github.com/OWASP/CheatSheetSeries/pull/2338)
+- **PR** · [`#2316`](https://github.com/OWASP/CheatSheetSeries/pull/2316) · [`#2333`](https://github.com/OWASP/CheatSheetSeries/pull/2333) · [`#2334`](https://github.com/OWASP/CheatSheetSeries/pull/2334) · [`#2335`](https://github.com/OWASP/CheatSheetSeries/pull/2335) · [`#2338`](https://github.com/OWASP/CheatSheetSeries/pull/2338)
 
 ### ![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat&logo=elastic&logoColor=white) elastic/kibana
 
 Improved Security Solution API documentation by clarifying the risks of deleting exception lists that remain linked to detection rules.
 
-- **Merged PRs** · [`#282198`](https://github.com/elastic/kibana/pull/282198)
+- **PR** · [`#282198`](https://github.com/elastic/kibana/pull/282198)
 
 ### ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) jupyterlab/jupyterlab
 
 Improved extension development documentation for theme-aware CSS and fixed file browser context-menu paste behavior so files can be pasted directly into the selected folder.
 
-- **Merged PRs** · [`#19282`](https://github.com/jupyterlab/jupyterlab/pull/19282)
-- **Open PRs** · [`#19230`](https://github.com/jupyterlab/jupyterlab/pull/19230)
+- **PR** · [`#19282`](https://github.com/jupyterlab/jupyterlab/pull/19282) · [`#19230`](https://github.com/jupyterlab/jupyterlab/pull/19230)
 
 ### ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white) apache/airflow
 
 Expanded logging architecture documentation with clearer coverage of default loggers and related task and advanced logging resources.
 
-- **Merged PRs** · [`#70842`](https://github.com/apache/airflow/pull/70842)
+- **PR** · [`#70842`](https://github.com/apache/airflow/pull/70842)
 
 </details>
 
