@@ -22,7 +22,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 - **[NYU OSIRIS Research Lab](https://osiris.cyber.nyu.edu)** — Cybersecurity research, AI evaluation, CTF infrastructure, and tools for NYU and the lab.
 - **[NYUSEC](https://ctftime.org/team/439)** — I compete with NYU’s CTF team and publish [challenge writeups](https://github.com/codewithdaniel1/CTF-Writeups) with original files and recovered artifacts. The repository links to rendered walkthroughs and the interactive CipherWiki archive.
-- **Competition results** — First place with NYUSEC at ISACA CTF and first place with CyberMade in the ISACA Global Cybersecurity Case Study Competition.
+- **Competition results** — First place with NYUSEC at [ISACA CTF](https://codewithdaniel1.github.io/competitions/isaca-student-chapters-ctf.html) and first place with CyberMade in the [ISACA Global Cybersecurity Case Study Competition](https://codewithdaniel1.github.io/competitions/isaca.html).
 
 <details>
 <summary>Browse writeups by event</summary>
