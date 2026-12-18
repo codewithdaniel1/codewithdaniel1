@@ -46,6 +46,10 @@ Updated Conda documentation across package specifications, environment managemen
 
 - **PR** · [`#16465`](https://github.com/conda/conda/pull/16465) · [`#16476`](https://github.com/conda/conda/pull/16476) · [`#16478`](https://github.com/conda/conda/pull/16478) · [`#16483`](https://github.com/conda/conda/pull/16483) · [`#16484`](https://github.com/conda/conda/pull/16484) · [`#16485`](https://github.com/conda/conda/pull/16485) · [`#16499`](https://github.com/conda/conda/pull/16499) · [`#16599`](https://github.com/conda/conda/pull/16599) · [`#16628`](https://github.com/conda/conda/pull/16628)
 
+Open pull requests propose updates to the environments concepts and data science guides.
+
+- **Open PRs** · [`#17112`](https://github.com/conda/conda/pull/17112) · [`#17113`](https://github.com/conda/conda/pull/17113)
+
 ### ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) docker/docs
 
 Clarified Docker documentation related to container restart behavior, NVIDIA GPU access, and OCI and Docker exporter output formats.
