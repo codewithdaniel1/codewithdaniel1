@@ -51,12 +51,12 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 ## <picture><img src="assets/profile-icons/opensource.svg" width="24" height="24" alt=""></picture> Open Source Contributions
 
 | Project | Contribution | Merged PRs | Open PRs |
-|:---:|---|---|---|
-| <a href="https://github.com/conda/conda"><img src="assets/rounded-badges/open-source-conda.svg" width="36" height="36" alt="Conda repository"></a><br>Conda | Updated Conda documentation across package specifications, environment management, shell activation, authenticated channels, channel concepts, and command-line usage. | <a href="https://github.com/conda/conda/pull/16465"><img src="assets/profile-text-links/pr-16465.svg" width="59" height="20" alt="#16465"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16476"><img src="assets/profile-text-links/pr-16476.svg" width="59" height="20" alt="#16476"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16478"><img src="assets/profile-text-links/pr-16478.svg" width="59" height="20" alt="#16478"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16483"><img src="assets/profile-text-links/pr-16483.svg" width="59" height="20" alt="#16483"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16484"><img src="assets/profile-text-links/pr-16484.svg" width="59" height="20" alt="#16484"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16485"><img src="assets/profile-text-links/pr-16485.svg" width="59" height="20" alt="#16485"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16499"><img src="assets/profile-text-links/pr-16499.svg" width="59" height="20" alt="#16499"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16599"><img src="assets/profile-text-links/pr-16599.svg" width="59" height="20" alt="#16599"></a> &nbsp; <a href="https://github.com/conda/conda/pull/16628"><img src="assets/profile-text-links/pr-16628.svg" width="59" height="20" alt="#16628"></a> | <a href="https://github.com/conda/conda/pull/17112"><img src="assets/profile-text-links/pr-17112.svg" width="59" height="20" alt="#17112"></a> &nbsp; <a href="https://github.com/conda/conda/pull/17113"><img src="assets/profile-text-links/pr-17113.svg" width="59" height="20" alt="#17113"></a> |
-| <a href="https://github.com/docker/docs"><img src="assets/rounded-badges/open-source-docker.svg" width="36" height="36" alt="Docker repository"></a><br>Docker | Clarified Docker documentation related to container restart behavior, NVIDIA GPU access, and OCI and Docker exporter output formats. | <a href="https://github.com/docker/docs/pull/25689"><img src="assets/profile-text-links/pr-25689.svg" width="59" height="20" alt="#25689"></a> | <a href="https://github.com/docker/docs/pull/25690"><img src="assets/profile-text-links/pr-25690.svg" width="59" height="20" alt="#25690"></a> &nbsp; <a href="https://github.com/docker/docs/pull/25698"><img src="assets/profile-text-links/pr-25698.svg" width="59" height="20" alt="#25698"></a> |
-| <a href="https://github.com/OpenCTI-Platform/opencti"><img src="assets/rounded-badges/open-source-opencti.svg" width="36" height="36" alt="OpenCTI repository"></a><br>OpenCTI | Improved OpenCTI documentation and Python client examples across data ingestion, STIX object handling, storage performance, and observable creation workflows. | <a href="https://github.com/OpenCTI-Platform/opencti/pull/17460"><img src="assets/profile-text-links/pr-17460.svg" width="59" height="20" alt="#17460"></a> &nbsp; <a href="https://github.com/OpenCTI-Platform/opencti/pull/17483"><img src="assets/profile-text-links/pr-17483.svg" width="59" height="20" alt="#17483"></a> | <a href="https://github.com/OpenCTI-Platform/opencti/pull/17482"><img src="assets/profile-text-links/pr-17482.svg" width="59" height="20" alt="#17482"></a> &nbsp; <a href="https://github.com/OpenCTI-Platform/opencti/pull/17484"><img src="assets/profile-text-links/pr-17484.svg" width="59" height="20" alt="#17484"></a> |
-| <a href="https://github.com/pypi/warehouse"><img src="assets/rounded-badges/open-source-pypi.svg" width="36" height="36" alt="PyPI Warehouse repository"></a><br>PyPI Warehouse | Improved PyPI documentation covering organization accounts, API token authentication, Twine credential handling, keyring integration, and Trusted Publishing. | <a href="https://github.com/pypi/warehouse/pull/20346"><img src="assets/profile-text-links/pr-20346.svg" width="59" height="20" alt="#20346"></a> &nbsp; <a href="https://github.com/pypi/warehouse/pull/20352"><img src="assets/profile-text-links/pr-20352.svg" width="59" height="20" alt="#20352"></a> |  |
-| <a href="https://github.com/OWASP/CheatSheetSeries"><img src="assets/rounded-badges/open-source-owasp.svg" width="36" height="36" alt="OWASP Cheat Sheet Series repository"></a><br>OWASP Cheat Sheet Series | Improved language consistency and US English usage across multiple OWASP security cheat sheets. | <a href="https://github.com/OWASP/CheatSheetSeries/pull/2316"><img src="assets/profile-text-links/pr-2316.svg" width="51" height="20" alt="#2316"></a> &nbsp; <a href="https://github.com/OWASP/CheatSheetSeries/pull/2333"><img src="assets/profile-text-links/pr-2333.svg" width="51" height="20" alt="#2333"></a> &nbsp; <a href="https://github.com/OWASP/CheatSheetSeries/pull/2334"><img src="assets/profile-text-links/pr-2334.svg" width="51" height="20" alt="#2334"></a> &nbsp; <a href="https://github.com/OWASP/CheatSheetSeries/pull/2335"><img src="assets/profile-text-links/pr-2335.svg" width="51" height="20" alt="#2335"></a> &nbsp; <a href="https://github.com/OWASP/CheatSheetSeries/pull/2338"><img src="assets/profile-text-links/pr-2338.svg" width="51" height="20" alt="#2338"></a> |  |
+|:---:|---|:---|:---|
+| <a href="https://github.com/conda/conda"><img src="assets/rounded-badges/open-source-conda.svg" width="36" height="36" alt="Conda repository"></a><br>Conda | Updated Conda documentation across package specifications, environment management, shell activation, authenticated channels, channel concepts, and command-line usage. | <a href="https://github.com/conda/conda/pull/16465"><img src="assets/profile-text-links/pr-16465.svg" width="59" height="20" alt="#16465"></a>&nbsp;<a href="https://github.com/conda/conda/pull/16476"><img src="assets/profile-text-links/pr-16476.svg" width="59" height="20" alt="#16476"></a><br><a href="https://github.com/conda/conda/pull/16478"><img src="assets/profile-text-links/pr-16478.svg" width="59" height="20" alt="#16478"></a>&nbsp;<a href="https://github.com/conda/conda/pull/16483"><img src="assets/profile-text-links/pr-16483.svg" width="59" height="20" alt="#16483"></a><br><a href="https://github.com/conda/conda/pull/16484"><img src="assets/profile-text-links/pr-16484.svg" width="59" height="20" alt="#16484"></a>&nbsp;<a href="https://github.com/conda/conda/pull/16485"><img src="assets/profile-text-links/pr-16485.svg" width="59" height="20" alt="#16485"></a><br><a href="https://github.com/conda/conda/pull/16499"><img src="assets/profile-text-links/pr-16499.svg" width="59" height="20" alt="#16499"></a>&nbsp;<a href="https://github.com/conda/conda/pull/16599"><img src="assets/profile-text-links/pr-16599.svg" width="59" height="20" alt="#16599"></a><br><a href="https://github.com/conda/conda/pull/16628"><img src="assets/profile-text-links/pr-16628.svg" width="59" height="20" alt="#16628"></a> | <a href="https://github.com/conda/conda/pull/17112"><img src="assets/profile-text-links/pr-17112.svg" width="59" height="20" alt="#17112"></a>&nbsp;<a href="https://github.com/conda/conda/pull/17113"><img src="assets/profile-text-links/pr-17113.svg" width="59" height="20" alt="#17113"></a> |
+| <a href="https://github.com/docker/docs"><img src="assets/rounded-badges/open-source-docker.svg" width="36" height="36" alt="Docker repository"></a><br>Docker | Clarified Docker documentation related to container restart behavior, NVIDIA GPU access, and OCI and Docker exporter output formats. | <a href="https://github.com/docker/docs/pull/25689"><img src="assets/profile-text-links/pr-25689.svg" width="59" height="20" alt="#25689"></a> | <a href="https://github.com/docker/docs/pull/25690"><img src="assets/profile-text-links/pr-25690.svg" width="59" height="20" alt="#25690"></a>&nbsp;<a href="https://github.com/docker/docs/pull/25698"><img src="assets/profile-text-links/pr-25698.svg" width="59" height="20" alt="#25698"></a> |
+| <a href="https://github.com/OpenCTI-Platform/opencti"><img src="assets/rounded-badges/open-source-opencti.svg" width="36" height="36" alt="OpenCTI repository"></a><br>OpenCTI | Improved OpenCTI documentation and Python client examples across data ingestion, STIX object handling, storage performance, and observable creation workflows. | <a href="https://github.com/OpenCTI-Platform/opencti/pull/17460"><img src="assets/profile-text-links/pr-17460.svg" width="59" height="20" alt="#17460"></a>&nbsp;<a href="https://github.com/OpenCTI-Platform/opencti/pull/17483"><img src="assets/profile-text-links/pr-17483.svg" width="59" height="20" alt="#17483"></a> | <a href="https://github.com/OpenCTI-Platform/opencti/pull/17482"><img src="assets/profile-text-links/pr-17482.svg" width="59" height="20" alt="#17482"></a>&nbsp;<a href="https://github.com/OpenCTI-Platform/opencti/pull/17484"><img src="assets/profile-text-links/pr-17484.svg" width="59" height="20" alt="#17484"></a> |
+| <a href="https://github.com/pypi/warehouse"><img src="assets/rounded-badges/open-source-pypi.svg" width="36" height="36" alt="PyPI Warehouse repository"></a><br>PyPI Warehouse | Improved PyPI documentation covering organization accounts, API token authentication, Twine credential handling, keyring integration, and Trusted Publishing. | <a href="https://github.com/pypi/warehouse/pull/20346"><img src="assets/profile-text-links/pr-20346.svg" width="59" height="20" alt="#20346"></a>&nbsp;<a href="https://github.com/pypi/warehouse/pull/20352"><img src="assets/profile-text-links/pr-20352.svg" width="59" height="20" alt="#20352"></a> |  |
+| <a href="https://github.com/OWASP/CheatSheetSeries"><img src="assets/rounded-badges/open-source-owasp.svg" width="36" height="36" alt="OWASP Cheat Sheet Series repository"></a><br>OWASP Cheat Sheet Series | Improved language consistency and US English usage across multiple OWASP security cheat sheets. | <a href="https://github.com/OWASP/CheatSheetSeries/pull/2316"><img src="assets/profile-text-links/pr-2316.svg" width="51" height="20" alt="#2316"></a>&nbsp;<a href="https://github.com/OWASP/CheatSheetSeries/pull/2333"><img src="assets/profile-text-links/pr-2333.svg" width="51" height="20" alt="#2333"></a><br><a href="https://github.com/OWASP/CheatSheetSeries/pull/2334"><img src="assets/profile-text-links/pr-2334.svg" width="51" height="20" alt="#2334"></a>&nbsp;<a href="https://github.com/OWASP/CheatSheetSeries/pull/2335"><img src="assets/profile-text-links/pr-2335.svg" width="51" height="20" alt="#2335"></a><br><a href="https://github.com/OWASP/CheatSheetSeries/pull/2338"><img src="assets/profile-text-links/pr-2338.svg" width="51" height="20" alt="#2338"></a> |  |
 | <a href="https://github.com/elastic/kibana"><img src="assets/open-source/kibana.svg" width="36" height="36" alt="Elastic Kibana repository"></a><br>Elastic Kibana | Improved Security Solution API documentation by clarifying the risks of deleting exception lists that remain linked to detection rules. | <a href="https://github.com/elastic/kibana/pull/282198"><img src="assets/profile-text-links/pr-282198.svg" width="67" height="20" alt="#282198"></a> |  |
 | <a href="https://github.com/jupyterlab/jupyterlab"><img src="assets/rounded-badges/open-source-jupyterlab.svg" width="36" height="36" alt="JupyterLab repository"></a><br>JupyterLab | Improved extension development documentation for theme-aware CSS and fixed file browser context-menu paste behavior so files can be pasted directly into the selected folder. | <a href="https://github.com/jupyterlab/jupyterlab/pull/19282"><img src="assets/profile-text-links/pr-19282.svg" width="59" height="20" alt="#19282"></a> | <a href="https://github.com/jupyterlab/jupyterlab/pull/19230"><img src="assets/profile-text-links/pr-19230.svg" width="59" height="20" alt="#19230"></a> |
 | <a href="https://github.com/apache/airflow"><img src="assets/open-source/airflow.svg" width="36" height="36" alt="Apache Airflow repository"></a><br>Apache Airflow | Expanded logging architecture documentation with clearer coverage of default loggers and related task and advanced logging resources. | <a href="https://github.com/apache/airflow/pull/70842"><img src="assets/profile-text-links/pr-70842.svg" width="59" height="20" alt="#70842"></a> |  |
@@ -65,7 +65,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ## <picture><img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""></picture> Technical toolkit
 
-<div align="center">
+<div align="left">
 
 **Languages & app development**
 
@@ -73,7 +73,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Machine learning & statistics**
 
@@ -81,7 +81,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Data platforms & databases**
 
@@ -89,7 +89,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Cloud, DevOps & collaboration**
 
@@ -97,7 +97,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Analytics & data engineering**
 
@@ -105,7 +105,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Visualization & reporting**
 
@@ -113,7 +113,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Trust & Security**
 
@@ -121,7 +121,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Financial crime, risk & compliance**
 
@@ -129,7 +129,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 </div>
 
-<div align="center">
+<div align="left">
 
 **Cybersecurity**
 
