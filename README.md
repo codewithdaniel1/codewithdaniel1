@@ -139,7 +139,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-<p align="center"><img src="assets/profile-icons/footer-signal.svg" width="320" height="68" alt=""></p>
+<p align="center"><img src="assets/profile-icons/footer-terminal.svg" width="380" height="98" alt=""></p>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%"/>

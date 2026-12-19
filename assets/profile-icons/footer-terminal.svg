@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="98" viewBox="0 0 380 98">
+  <defs>
+    <linearGradient id="trace" x1="0" x2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#357385" stop-opacity=".28"/>
+      <stop offset=".38" stop-color="#63d9e6"/>
+      <stop offset=".62" stop-color="#63d9e6"/>
+      <stop offset="1" stop-color="#357385" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="0" y2="1">
+      <stop stop-color="#1a2933"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#trace)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 30h38l13 13h78m-9-1-13-13h-29l-9-9H74M26 68h38l14-14h71m-9 3-14 14h-18l-9 9H85"/>
+    <path d="M360 30h-38l-13 13h-78m9-1 13-13h29l9-9h15m48 48h-38l-14-14h-71m9 3 14 14h18l9 9h14"/>
+  </g>
+  <g fill="#0d1117" stroke="#498b98" stroke-width="1.4">
+    <circle cx="20" cy="30" r="3"/><circle cx="74" cy="20" r="2.5"/><circle cx="26" cy="68" r="3"/><circle cx="85" cy="80" r="2.5"/>
+    <circle cx="360" cy="30" r="3"/><circle cx="306" cy="20" r="2.5"/><circle cx="354" cy="68" r="3"/><circle cx="295" cy="80" r="2.5"/>
+  </g>
+  <rect x="149" y="14" width="82" height="60" rx="10" fill="url(#screen)" stroke="#76d6e4" stroke-width="1.7"/>
+  <path d="M150 28h80" stroke="#4d8b9a" stroke-width="1"/>
+  <circle cx="158" cy="22" r="1.6" fill="#f0be69"/>
+  <circle cx="164" cy="22" r="1.6" fill="#4fb6c4"/>
+  <circle cx="170" cy="22" r="1.6" fill="#477482"/>
+  <path d="m172 41 10 9-10 9m20 1h15" fill="none" stroke="#8ff3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 75v8m-16 1h32" fill="none" stroke="#4e8c9a" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
