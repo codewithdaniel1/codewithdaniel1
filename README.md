@@ -63,7 +63,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""> Tech arsenal
+## <img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""> Technical toolkit
 
 <div align="center">
 
@@ -115,9 +115,9 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 <div align="center">
 
-**Cybersecurity**
+**Trust & Security**
 
-<img src="assets/tech-arsenal-colors/opencti.svg" height="28" alt="OpenCTI"> <img src="assets/rounded-badges/kibana.svg" height="28" alt="Kibana"> <img src="assets/rounded-badges/splunk.svg" height="28" alt="Splunk"> <img src="assets/rounded-badges/tor.svg" height="28" alt="Tor"> <img src="assets/rounded-badges/cloudflare.svg" height="28" alt="Cloudflare"> <img src="assets/rounded-badges/kali-linux.svg" height="28" alt="Kali Linux"> <img src="assets/rounded-badges/wireshark.svg" height="28" alt="Wireshark"> <img src="assets/rounded-badges/burp-suite.svg" height="28" alt="Burp Suite"> <img src="assets/tech-arsenal-colors/threat-intelligence.svg" height="28" alt="Threat intelligence"> <img src="assets/tech-arsenal-colors/security-telemetry.svg" height="28" alt="security telemetry"> <img src="assets/tech-arsenal-colors/authentication-analysis.svg" height="28" alt="authentication analysis"> <img src="assets/tech-arsenal-colors/lateral-movement-analysis.svg" height="28" alt="lateral movement analysis"> <img src="assets/tech-arsenal-colors/honeypot-research.svg" height="28" alt="honeypot research"> <img src="assets/tech-arsenal-colors/wireless-analysis.svg" height="28" alt="wireless analysis"> <img src="assets/tech-arsenal-colors/wardriving.svg" height="28" alt="wardriving"> <img src="assets/tech-arsenal-colors/digital-forensics.svg" height="28" alt="digital forensics"> <img src="assets/tech-arsenal-colors/ctf-problem-solving.svg" height="28" alt="CTF problem solving"> <img src="assets/tech-arsenal-colors/ai-security.svg" height="28" alt="AI security">
+<img src="assets/tech-arsenal-colors/fraud-analytics.svg" height="28" alt="fraud analytics"> <img src="assets/tech-arsenal-colors/digital-fraud.svg" height="28" alt="digital fraud"> <img src="assets/tech-arsenal-colors/rewards-fraud.svg" height="28" alt="rewards fraud"> <img src="assets/tech-arsenal-colors/credit-card-fraud.svg" height="28" alt="credit card fraud"> <img src="assets/tech-arsenal-colors/fraud-investigations.svg" height="28" alt="fraud investigations"> <img src="assets/tech-arsenal-colors/trust-safety-intelligence.svg" height="28" alt="trust &amp; safety intelligence"> <img src="assets/tech-arsenal-colors/product-oversight.svg" height="28" alt="product oversight">
 
 </div>
 
@@ -131,9 +131,9 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 <div align="center">
 
-**Trust & Security**
+**Cybersecurity**
 
-<img src="assets/tech-arsenal-colors/fraud-analytics.svg" height="28" alt="fraud analytics"> <img src="assets/tech-arsenal-colors/digital-fraud.svg" height="28" alt="digital fraud"> <img src="assets/tech-arsenal-colors/rewards-fraud.svg" height="28" alt="rewards fraud"> <img src="assets/tech-arsenal-colors/credit-card-fraud.svg" height="28" alt="credit card fraud"> <img src="assets/tech-arsenal-colors/fraud-investigations.svg" height="28" alt="fraud investigations"> <img src="assets/tech-arsenal-colors/trust-safety-intelligence.svg" height="28" alt="trust &amp; safety intelligence"> <img src="assets/tech-arsenal-colors/product-oversight.svg" height="28" alt="product oversight">
+<img src="assets/tech-arsenal-colors/opencti.svg" height="28" alt="OpenCTI"> <img src="assets/rounded-badges/kibana.svg" height="28" alt="Kibana"> <img src="assets/rounded-badges/splunk.svg" height="28" alt="Splunk"> <img src="assets/rounded-badges/tor.svg" height="28" alt="Tor"> <img src="assets/rounded-badges/cloudflare.svg" height="28" alt="Cloudflare"> <img src="assets/rounded-badges/kali-linux.svg" height="28" alt="Kali Linux"> <img src="assets/rounded-badges/wireshark.svg" height="28" alt="Wireshark"> <img src="assets/rounded-badges/burp-suite.svg" height="28" alt="Burp Suite"> <img src="assets/tech-arsenal-colors/threat-intelligence.svg" height="28" alt="Threat intelligence"> <img src="assets/tech-arsenal-colors/security-telemetry.svg" height="28" alt="security telemetry"> <img src="assets/tech-arsenal-colors/authentication-analysis.svg" height="28" alt="authentication analysis"> <img src="assets/tech-arsenal-colors/lateral-movement-analysis.svg" height="28" alt="lateral movement analysis"> <img src="assets/tech-arsenal-colors/honeypot-research.svg" height="28" alt="honeypot research"> <img src="assets/tech-arsenal-colors/wireless-analysis.svg" height="28" alt="wireless analysis"> <img src="assets/tech-arsenal-colors/wardriving.svg" height="28" alt="wardriving"> <img src="assets/tech-arsenal-colors/digital-forensics.svg" height="28" alt="digital forensics"> <img src="assets/tech-arsenal-colors/ctf-problem-solving.svg" height="28" alt="CTF problem solving"> <img src="assets/tech-arsenal-colors/ai-security.svg" height="28" alt="AI security">
 
 </div>
 
