@@ -6,7 +6,7 @@
 
 **Let’s connect**
 
-<a href="https://codewithdaniel1.github.io/"><img src="assets/rounded-badges/personal-website.svg" alt="Personal Website"></a> &nbsp; <a href="https://linkedin.com/in/d-p-"><img src="assets/profile-icons/linkedin-link.svg" height="28" alt="LinkedIn"></a> &nbsp; <a href="mailto:codewithdaniel1@gmail.com"><img src="assets/rounded-badges/email.svg" alt="Email"></a>
+<a href="https://codewithdaniel1.github.io/"><img src="assets/rounded-badges/personal-website.svg" alt="Personal Website"></a> &nbsp; <a href="https://linkedin.com/in/d-p-"><img src="assets/profile-icons/linkedin-rounded.svg" height="28" alt="LinkedIn"></a> &nbsp; <a href="mailto:codewithdaniel1@gmail.com"><img src="assets/rounded-badges/email.svg" alt="Email"></a>
 
 </div>
 
