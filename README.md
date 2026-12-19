@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00e5ff&height=220&section=header&text=Daniel&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%C2%B7%20Quantitative%20Analytics%20%C2%B7%20Cybersecurity&descSize=19&descAlignY=60&animation=fadeIn" alt="header" width="100%"/>
+<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00e5ff&height=220&section=header&text=Daniel&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%C2%B7%20Quantitative%20Analytics%20%C2%B7%20Cybersecurity&descSize=19&descAlignY=60&animation=fadeIn" alt="header" width="100%"/></picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=700&lines=Building%20software%20and%20models;Evaluating%20AI%20and%20security%20systems;Researching%20AI%20%26%20Cybersecurity%20at%20NYU" alt="Typing SVG" />
+<picture><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=700&lines=Building%20software%20and%20models;Evaluating%20AI%20and%20security%20systems;Researching%20AI%20%26%20Cybersecurity%20at%20NYU" alt="Typing SVG" /></picture>
 
 **Let’s connect**
 
@@ -12,9 +12,9 @@
 
 ---
 
-## <img src="assets/profile-icons/whoami-heading.svg" width="130" height="30" alt="$ whoami">
+## <picture><img src="assets/profile-icons/whoami-heading.svg" width="130" height="30" alt="$ whoami"></picture>
 
-<img src="assets/profile-icons/whoami.svg" width="720" alt="name: Daniel; location: New York City, NY; day job: Strategic Analytics &amp; Security @ JPMC; studying: MS Cybersecurity @ NYU Tandon; also holds: MS Data Science; lab: OSIRIS Research Lab @ NYU; focus: AI · Quantitative Analytics · Cybersecurity; status: always shipping something">
+<picture><img src="assets/profile-icons/whoami.svg" width="720" alt="name: Daniel; location: New York City, NY; day job: Strategic Analytics &amp; Security @ JPMC; studying: MS Cybersecurity @ NYU Tandon; also holds: MS Data Science; lab: OSIRIS Research Lab @ NYU; focus: AI · Quantitative Analytics · Cybersecurity; status: always shipping something"></picture>
 
 I lead technical and analytical work across AI, quantitative analytics, and cybersecurity, building software and models that address complex problems. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
@@ -22,7 +22,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <img src="assets/profile-icons/projects.svg" width="24" height="24" alt=""> What I’m working on
+## <picture><img src="assets/profile-icons/projects.svg" width="24" height="24" alt=""></picture> What I’m working on
 
 | Project | What it is |
 |:---:|---|
@@ -38,7 +38,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <img src="assets/profile-icons/research.svg" width="24" height="24" alt=""> Research & competitions
+## <picture><img src="assets/profile-icons/research.svg" width="24" height="24" alt=""></picture> Research & competitions
 
 | Research & competition | Details |
 |:---:|---|
@@ -48,7 +48,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <img src="assets/profile-icons/opensource.svg" width="24" height="24" alt=""> Open Source Contributions
+## <picture><img src="assets/profile-icons/opensource.svg" width="24" height="24" alt=""></picture> Open Source Contributions
 
 | Project | Contribution | Merged PRs | Open PRs |
 |:---:|---|---|---|
@@ -63,7 +63,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""> Technical toolkit
+## <picture><img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""></picture> Technical toolkit
 
 <div align="center">
 
@@ -139,8 +139,8 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-<p align="center"><img src="assets/profile-icons/footer-terminal.svg" width="380" height="98" alt=""></p>
+<p align="center"><picture><img src="assets/profile-icons/footer-terminal.svg" width="380" height="98" alt=""></picture></p>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%"/>
+<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%"/></picture>
 </div>
