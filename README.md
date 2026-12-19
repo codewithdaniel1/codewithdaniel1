@@ -18,7 +18,7 @@
 
 I lead technical and analytical work across AI, quantitative analytics, and cybersecurity, building software and models that address complex problems. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
-<a href="https://osiris.cyber.nyu.edu/members/"><img src="assets/profile-icons/osiris-link.svg" height="28" alt="NYU OSIRIS Lab"></a>
+<a href="https://osiris.cyber.nyu.edu/members/"><img src="assets/profile-icons/osiris-teal.svg" height="28" alt="NYU OSIRIS Lab"></a>
 
 ---
 
