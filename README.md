@@ -12,7 +12,7 @@
 
 ---
 
-## `$ whoami`
+## <img src="assets/profile-icons/whoami-heading.svg" width="130" height="30" alt="$ whoami">
 
 <img src="assets/profile-icons/whoami.svg" width="720" alt="name: Daniel; location: New York City, NY; day job: Strategic Analytics &amp; Security @ JPMC; studying: MS Cybersecurity @ NYU Tandon; also holds: MS Data Science; lab: OSIRIS Research Lab @ NYU; focus: AI · Quantitative Analytics · Cybersecurity; status: always shipping something">
 

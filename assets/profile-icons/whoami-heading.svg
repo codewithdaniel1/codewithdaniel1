@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 30" width="130" height="30" role="img" aria-label="$ whoami">
+  <title>$ whoami</title>
+  <rect width="130" height="30" rx="8" fill="#20262e"/>
+  <text x="8" y="21" fill="#e2bd72" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22" font-weight="700">$ whoami</text>
+</svg>
