@@ -40,11 +40,11 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ## <img src="assets/profile-icons/research.svg" width="24" height="24" alt=""> Research & competitions
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Research or competition | Details |
-|:---:|---|---|
-| <img src="assets/rounded-badges/profile-icons-nyu.svg" width="36" height="36" alt=""> | **[NYU OSIRIS Research Lab](https://osiris.cyber.nyu.edu)** | Cybersecurity research, AI evaluation, CTF infrastructure, and tools for NYU and the lab. |
-| <img src="assets/profile-icons/nyusec.svg" width="36" height="36" alt=""> | **[NYUSEC](https://ctftime.org/team/439)** | I compete with NYU’s CTF team and publish [challenge writeups](https://github.com/codewithdaniel1/CTF-Writeups) with original files and recovered artifacts. The repository links to rendered walkthroughs and the interactive CipherWiki archive. |
-| <img src="assets/rounded-badges/profile-icons-isaca.svg" width="36" height="36" alt=""> | **Competition results** | <ul><li>First place with NYUSEC at <a href="https://codewithdaniel1.github.io/competitions/isaca-student-chapters-ctf.html">ISACA CTF</a></li><li>First place with CyberMade in the <a href="https://codewithdaniel1.github.io/competitions/isaca.html">ISACA Global Cybersecurity Case Study Competition</a></li></ul> |
+| Research or competition | Details |
+|:---:|---|
+| <a href="https://osiris.cyber.nyu.edu"><img src="assets/rounded-badges/profile-icons-nyu.svg" width="36" height="36" alt="NYU OSIRIS Research Lab"></a><br>NYU OSIRIS Research Lab | Cybersecurity research, AI evaluation, CTF infrastructure, and tools for NYU and the lab. |
+| <a href="https://ctftime.org/team/439"><img src="assets/profile-icons/nyusec.svg" width="36" height="36" alt="NYUSEC"></a><br>NYUSEC | I compete with NYU’s CTF team and publish [challenge writeups](https://github.com/codewithdaniel1/CTF-Writeups) with original files and recovered artifacts. The repository links to rendered walkthroughs and the interactive CipherWiki archive. |
+| <a href="https://codewithdaniel1.github.io/competition.html"><img src="assets/rounded-badges/profile-icons-isaca.svg" width="36" height="36" alt="Competition results"></a><br>Competition results | <ul><li>First place with NYUSEC at <a href="https://codewithdaniel1.github.io/competitions/isaca-student-chapters-ctf.html">ISACA CTF</a></li><li>First place with CyberMade in the <a href="https://codewithdaniel1.github.io/competitions/isaca.html">ISACA Global Cybersecurity Case Study Competition</a></li></ul> |
 
 ---
 
