@@ -40,7 +40,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ## <img src="assets/profile-icons/research.svg" width="24" height="24" alt=""> Research & competitions
 
-| Research or competition | Details |
+| Research & competition | Details |
 |:---:|---|
 | <a href="https://osiris.cyber.nyu.edu"><img src="assets/rounded-badges/profile-icons-nyu.svg" width="36" height="36" alt="NYU OSIRIS Research Lab"></a><br>NYU OSIRIS Research Lab | Cybersecurity research, AI evaluation, CTF infrastructure, and tools for NYU and the lab. |
 | <a href="https://ctftime.org/team/439"><img src="assets/profile-icons/nyusec.svg" width="36" height="36" alt="NYUSEC"></a><br>NYUSEC | I compete with NYU’s CTF team and publish [challenge writeups](https://github.com/codewithdaniel1/CTF-Writeups) with original files and recovered artifacts. The repository links to rendered walkthroughs and the interactive CipherWiki archive. |
