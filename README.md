@@ -14,7 +14,7 @@
 
 ## <picture><img src="assets/profile-icons/whoami-heading.svg" width="130" height="30" alt="$ whoami"></picture>
 
-<picture><img src="assets/profile-icons/terminal-bio.svg" width="720" alt="name: Daniel; location: New York City, NY; day job: Strategic Analytics &amp; Security @ JPMC; studying: MS Cybersecurity @ NYU; also holds: MS Data Science; lab: OSIRIS Research Lab @ NYU; focus: AI · Quantitative Analytics · Cybersecurity; status: always shipping something"></picture>
+<picture><img src="assets/profile-icons/profile-terminal.svg" width="720" alt="name: Daniel; location: New York City, NY; day job: Strategic Analytics &amp; Security @ JPMC; studying: MS Cybersecurity; also holds: MS Data Science; lab: OSIRIS Research Lab @ NYU; focus: AI · Quantitative Analytics · Cybersecurity; status: always shipping something"></picture>
 
 I lead technical and analytical work across AI, quantitative analytics, and cybersecurity, building software and models that address complex problems. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
