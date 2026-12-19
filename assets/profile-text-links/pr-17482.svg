@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="20" viewBox="0 0 59 20">
+  <title>#17482</title>
+  <style>
+    text { fill: #795018; }
+    .chip { fill: #f5ecdc; }
+    @media (prefers-color-scheme:dark) {
+      text { fill: #e2bd72; }
+      .chip { fill: #25221d; }
+    }
+  </style>
+  <rect class="chip" width="100%" height="100%" rx="4"/>
+  <text x="5" y="14" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" textLength="48" lengthAdjust="spacingAndGlyphs" text-decoration="underline">#17482</text>
+</svg>
