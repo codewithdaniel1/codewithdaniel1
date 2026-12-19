@@ -6,7 +6,7 @@
 
 **Let’s connect**
 
-<a href="https://codewithdaniel1.github.io/"><img src="https://img.shields.io/badge/Personal%20Website-244B78?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website"></a> &nbsp; <a href="https://linkedin.com/in/d-p-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> &nbsp; <a href="mailto:codewithdaniel1@gmail.com"><img src="https://img.shields.io/badge/Email-16788A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://codewithdaniel1.github.io/"><img src="https://img.shields.io/badge/Personal%20Website-244B78?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website"></a> &nbsp; <a href="https://linkedin.com/in/d-p-"><img src="assets/profile-icons/linkedin-link.svg" height="28" alt="LinkedIn"></a> &nbsp; <a href="mailto:codewithdaniel1@gmail.com"><img src="https://img.shields.io/badge/Email-16788A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
