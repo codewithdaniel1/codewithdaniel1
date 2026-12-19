@@ -1,8 +1,8 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:00e5ff&amp;height=220§ion=header&amp;text=Daniel&amp;fontSize=72&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Artificial%20Intelligence%20%C2%B7%20Quantitative%20Analytics%20%C2%B7%20Cybersecurity&amp;descSize=19&amp;descAlignY=60&amp;animation=fadeIn"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00e5ff&height=220&section=header&text=Daniel&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%C2%B7%20Quantitative%20Analytics%20%C2%B7%20Cybersecurity&descSize=19&descAlignY=60&animation=fadeIn" alt="header" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/banner-light.svg"><img src="assets/profile-icons/banner-dark.svg" alt="header" width="100%"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=116074¢er=true&amp;vCenter=true&amp;width=700&amp;lines=Building%20software%20and%20models;Evaluating%20AI%20and%20security%20systems;Researching%20AI%20%26%20Cybersecurity%20at%20NYU"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=700&lines=Building%20software%20and%20models;Evaluating%20AI%20and%20security%20systems;Researching%20AI%20%26%20Cybersecurity%20at%20NYU" alt="Typing SVG" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/tagline-light.svg"><img src="assets/profile-icons/tagline-dark.svg" alt="Typing SVG" /></picture>
 
 **Let’s connect**
 
@@ -142,5 +142,5 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/footer-terminal.svg"><img src="assets/profile-icons/footer-terminal.svg" width="380" height="98" alt=""></picture></p>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:91cbd2,50:d5e9f4,100:f0f7fc&amp;height=120§ion=footer"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/wave-light.svg"><img src="assets/profile-icons/wave-dark.svg" alt="footer" width="100%"/></picture>
 </div>
