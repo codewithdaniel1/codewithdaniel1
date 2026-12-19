@@ -1,5 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 30" width="130" height="30" role="img" aria-label="$ whoami">
   <title>$ whoami</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .typing-window { animation: type-command 6.2s steps(6, end) infinite; }
+    }
+    @keyframes type-command {
+      0%, 100% { width: 26.5px; }
+      18%, 82% { width: 106px; }
+    }
+  </style>
+  <clipPath id="command-clip">
+    <rect class="typing-window" x="8" width="106" height="30"/>
+  </clipPath>
   <rect width="130" height="30" rx="8" fill="#20262e"/>
-  <text x="8" y="21" fill="#e2bd72" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22" font-weight="700">$ whoami</text>
+  <text clip-path="url(#command-clip)" x="8" textLength="106" lengthAdjust="spacingAndGlyphs" y="21" fill="#e2bd72" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22" font-weight="700">$ whoami</text>
 </svg>
