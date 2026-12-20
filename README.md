@@ -22,7 +22,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <picture><img src="assets/profile-icons/projects.svg" width="24" height="24" alt=""></picture> What I’m working on
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/projects.svg"><img src="assets/profile-icons/projects.svg" width="24" height="24" alt=""></picture> What I’m working on
 
 | Project | What it is |
 |:---:|---|
@@ -38,7 +38,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <picture><img src="assets/profile-icons/research.svg" width="24" height="24" alt=""></picture> Research & competitions
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/research.svg"><img src="assets/profile-icons/research.svg" width="24" height="24" alt=""></picture> Research & competitions
 
 | Research & competition | Details |
 |:---:|---|
@@ -48,7 +48,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <picture><img src="assets/profile-icons/opensource.svg" width="24" height="24" alt=""></picture> Open Source Contributions
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/opensource.svg"><img src="assets/profile-icons/opensource.svg" width="24" height="24" alt=""></picture> Open Source Contributions
 
 <table>
   <thead>
@@ -108,7 +108,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## <picture><img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""></picture> Technical toolkit
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/arsenal.svg"><img src="assets/profile-icons/arsenal.svg" width="24" height="24" alt=""></picture> Technical toolkit
 
 <div align="left">
 

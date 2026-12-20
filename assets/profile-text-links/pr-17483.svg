@@ -2,7 +2,7 @@
   <title>#17483</title>
   <style>
     text { fill: #795018; }
-    .chip { fill: #f5ecdc; }
+    .chip { fill: #fbf8f2; }
     @media (prefers-color-scheme:dark) {
       text { fill: #e2bd72; }
       .chip { fill: #25221d; }
