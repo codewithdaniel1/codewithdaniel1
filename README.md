@@ -6,7 +6,7 @@
 
 **Let’s connect**
 
-<a href="https://codewithdaniel1.github.io/"><img src="assets/rounded-badges/personal-website.svg" alt="Personal Website"></a> &nbsp; <a href="https://linkedin.com/in/d-p-"><img src="assets/profile-icons/linkedin-rounded.svg" height="28" alt="LinkedIn"></a> &nbsp; <a href="mailto:codewithdaniel1@gmail.com"><img src="assets/rounded-badges/email.svg" alt="Email"></a>
+<a href="https://codewithdaniel1.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/contact-website.svg"><img src="assets/profile-icons/contact-website-dark.svg" alt="Personal Website"></picture></a> &nbsp; <a href="https://linkedin.com/in/d-p-"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/contact-linkedin.svg"><img src="assets/profile-icons/contact-linkedin-dark.svg" height="28" alt="LinkedIn"></picture></a> &nbsp; <a href="mailto:codewithdaniel1@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/contact-email.svg"><img src="assets/profile-icons/contact-email-dark.svg" alt="Email"></picture></a>
 
 </div>
 
@@ -18,7 +18,7 @@
 
 I lead technical and analytical work across AI, quantitative analytics, and cybersecurity, building software and models that address complex problems. At NYU’s OSIRIS Research Lab, I work on cybersecurity research, AI evaluation, and CTF infrastructure.
 
-<a href="https://osiris.cyber.nyu.edu/members/"><img src="assets/profile-icons/osiris-teal.svg" height="28" alt="NYU OSIRIS Lab"></a>
+<a href="https://osiris.cyber.nyu.edu/members/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/contact-osiris.svg"><img src="assets/profile-icons/contact-osiris-dark.svg" height="28" alt="NYU OSIRIS Lab"></picture></a>
 
 ---
 
