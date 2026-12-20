@@ -92,7 +92,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
       <td nowrap width="142">-</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/jupyterlab/jupyterlab"><img src="assets/rounded-badges/open-source-jupyterlab.svg" width="36" height="36" alt="JupyterLab repository"></a><br>JupyterLab</td>
+      <td align="center"><a href="https://github.com/jupyterlab/jupyterlab"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rounded-badges/open-source-jupyterlab.svg"><img src="assets/profile-icons/jupyterlab-dark.svg" width="36" height="36" alt="JupyterLab repository"></picture></a><br>JupyterLab</td>
       <td>Improved extension development documentation for theme-aware CSS and fixed file browser context-menu paste behavior so files can be pasted directly into the selected folder.</td>
       <td nowrap width="142"><a href="https://github.com/jupyterlab/jupyterlab/pull/19282"><img src="assets/profile-text-links/pr-19282.svg" width="59" height="20" alt="#19282"></a></td>
       <td nowrap width="142"><a href="https://github.com/jupyterlab/jupyterlab/pull/19230"><img src="assets/profile-text-links/pr-19230.svg" width="59" height="20" alt="#19230"></a></td>

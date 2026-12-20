@@ -21,7 +21,7 @@
                     dur='6200ms' fill='remove'
                     values='m0,25 h0 ; m0,25 h700 ; m0,25 h700 ; m0,25 h0' keyTimes='0;0.64516129032258;0.83870967741935;1' />
                     </path>
-    <text font-family='"JetBrains Mono", monospace' fill='#00E5FF' font-size='22'
+    <text font-family='"JetBrains Mono", monospace' fill='#00C9DF' font-size='22'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
@@ -35,7 +35,7 @@
                     dur='6200ms' fill='remove'
                     values='m0,25 h0 ; m0,25 h700 ; m0,25 h700 ; m0,25 h0' keyTimes='0;0.64516129032258;0.83870967741935;1' />
                     </path>
-    <text font-family='"JetBrains Mono", monospace' fill='#00E5FF' font-size='22'
+    <text font-family='"JetBrains Mono", monospace' fill='#00C9DF' font-size='22'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
@@ -49,7 +49,7 @@
                     dur='6200ms' fill='remove'
                     values='m0,25 h0 ; m0,25 h700 ; m0,25 h700 ; m0,25 h0' keyTimes='0;0.64516129032258;0.83870967741935;1' />
                     </path>
-    <text font-family='"JetBrains Mono", monospace' fill='#00E5FF' font-size='22'
+    <text font-family='"JetBrains Mono", monospace' fill='#00C9DF' font-size='22'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
