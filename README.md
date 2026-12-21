@@ -21,17 +21,6 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ---
 
-## Professional experience
-
-| Organization | Experience | Years |
-|---|---|---|
-| JPMorgan Chase | Strategic Analytics & Security | 2026–Present |
-| Deutsche Bank | Quantitative Analytics | 2023–2026 |
-| PNC Bank | Quantitative Analytics | 2021–2023 |
-| PNC Bank | Software Engineering | 2020–2021 |
-
----
-
 ## <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/projects.svg"><img src="assets/profile-icons/projects.svg" width="24" height="24" alt=""></picture> What I’m working on
 
 | Project | What it is |
