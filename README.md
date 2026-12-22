@@ -100,7 +100,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
       <td align="center"><a href="https://github.com/apache/airflow"><img src="assets/open-source/airflow.svg" width="36" height="36" alt="Apache Airflow repository"></a><br>Apache Airflow</td>
       <td>Expanded logging architecture documentation with clearer coverage of default loggers and related task and advanced logging resources.</td>
       <td nowrap width="142"><a href="https://github.com/apache/airflow/pull/70842"><img src="assets/profile-text-links/pr-70842.svg" width="59" height="20" alt="#70842"></a></td>
-      <td nowrap width="142">-</td>
+      <td nowrap width="142"><a href="https://github.com/apache/airflow/pull/79613"><img src="assets/profile-text-links/pr-79613.svg" width="59" height="20" alt="#79613"></a></td>
     </tr>
   </tbody>
 </table>
