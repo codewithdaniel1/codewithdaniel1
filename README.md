@@ -88,7 +88,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
       <td align="center"><a href="https://github.com/elastic/kibana"><img src="assets/open-source/kibana.svg" width="36" height="36" alt="Elastic Kibana repository"></a><br>Elastic Kibana</td>
       <td>Improved Security Solution API documentation by clarifying the risks of deleting exception lists that remain linked to detection rules.</td>
       <td nowrap width="142"><a href="https://github.com/elastic/kibana/pull/282198"><img src="assets/profile-text-links/pr-282198.svg" width="67" height="20" alt="#282198"></a></td>
-      <td nowrap width="142">-</td>
+      <td nowrap width="142"><a href="https://github.com/elastic/kibana/pull/312424"><img src="assets/profile-text-links/pr-312424.svg" width="67" height="20" alt="#312424"></a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/jupyterlab/jupyterlab"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rounded-badges/open-source-jupyterlab.svg"><img src="assets/profile-icons/jupyterlab-dark.svg" width="36" height="36" alt="JupyterLab repository"></picture></a><br>JupyterLab</td>
