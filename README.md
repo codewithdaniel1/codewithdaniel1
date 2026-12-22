@@ -23,22 +23,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
 
 ## <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/projects.svg"><img src="assets/profile-icons/projects.svg" width="24" height="24" alt=""></picture> What I’m working on
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-curve/dark.png"><img src="assets/project-curve/light.png" width="100%" alt="Nine projects arranged on an S-curve. Project descriptions and links follow."></picture>
-
-<details>
-<summary>Project descriptions and links</summary>
-<ul>
-<li><a name="bilt-pulse"></a><a href="https://github.com/codewithdaniel1/bilt-pulse"><img src="assets/rounded-badges/profile-icons-bilt.svg" width="36" height="36" alt="Bilt Pulse repository"></a> <strong>Bilt Pulse</strong> — Helps neighborhood shops use sales data and Bilt’s Member MCP to launch time-limited offers during slow hours. Built at eeg/hack at Bilt HQ. <a href="https://bilt-pulse.netlify.app/?view=customer"><img src="assets/profile-text-links/try-the-live-demo.svg" width="126" height="19" alt="Try the live demo"></a></li>
-<li><a name="noweda"></a><a href="https://github.com/codewithdaniel1/NowEDA"><img src="assets/profile-icons/noweda.svg" width="36" height="36" alt="NowEDA repository"></a> <strong>NowEDA</strong> — A pandas extension for profiling datasets, spotting data quality issues, and choosing a first model. <a href="https://pypi.org/project/noweda/"><img src="assets/profile-text-links/view-on-pypi.svg" width="97" height="19" alt="View on PyPI"></a></li>
-<li><a href="https://github.com/codewithdaniel1/Explainable-AML-Transaction-Monitoring"><img src="assets/profile-icons/aml.svg" width="36" height="36" alt="AML System Design and Modeling repository"></a> <strong>AML System Design and Modeling</strong> — Designs an anti-money laundering monitoring workflow that combines rules, anomaly detection, and account-network signals. Compares three models and measures the tradeoff between detection coverage and investigator workload. </li>
-<li><a name="cyber-actor-atlas"></a><a href="https://github.com/codewithdaniel1/CyberActorAtlas"><img src="assets/profile-icons/atlas.svg" width="36" height="36" alt="Cyber Actor Atlas repository"></a> <strong>Cyber Actor Atlas</strong> — Maps publicly reported cyber actor origins and offers a downloadable dataset. <a href="https://cyberactoratlas.pages.dev/"><img src="assets/profile-text-links/explore-the-live-atlas.svg" width="152" height="19" alt="Explore the live atlas"></a></li>
-<li><a name="taxi-minute"></a><a href="https://github.com/codewithdaniel1/taxi-minute"><img src="assets/profile-icons/taxi.svg" width="36" height="36" alt="Taxi-Minute repository"></a> <strong>Taxi-Minute</strong> — Estimates NYC yellow taxi trip times in the browser with LightGBM and public TLC data. <a href="https://codewithdaniel1.github.io/taxi-minute/"><img src="assets/profile-text-links/try-taxi-minute.svg" width="120" height="19" alt="Try Taxi-Minute"></a></li>
-<li><a href="https://github.com/codewithdaniel1/CyberSLM"><img src="assets/profile-icons/slm.svg" width="36" height="36" alt="CyberSLM repository"></a> <strong>CyberSLM</strong> — Runs small language models locally for cybersecurity analysis. </li>
-<li><a href="https://github.com/codewithdaniel1/CyberWorkbench"><img src="assets/profile-icons/workbench.svg" width="36" height="36" alt="CyberWorkbench repository"></a> <strong>CyberWorkbench</strong> — Brings file analysis, encoding, cryptography, and network utilities into one workspace. </li>
-<li><a href="https://github.com/codewithdaniel1/lateral-movement-detection"><img src="assets/profile-icons/graph.svg" width="36" height="36" alt="Graph-Based Lateral Movement Detection repository"></a> <strong>Graph-Based Lateral Movement Detection</strong> — Evaluates graph-based anomaly detection on enterprise authentication data. </li>
-<li><a href="https://github.com/codewithdaniel1/Explainable-Cyber-Threat-Defense-Workbench"><img src="assets/profile-icons/defense.svg" width="36" height="36" alt="Explainable Cyber Threat Defense Workbench repository"></a> <strong>Explainable Cyber Threat Defense Workbench</strong> — Compares how to prioritize known and unfamiliar network threats with a fixed review budget. </li>
-</ul>
-</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-curve/dark.png"><img src="assets/project-curve/light.png" width="100%" alt="Nine projects arranged on an S-curve."></picture>
 
 ---
 
