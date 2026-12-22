@@ -76,7 +76,7 @@ I lead technical and analytical work across AI, quantitative analytics, and cybe
       <td align="center"><a href="https://github.com/pypi/warehouse"><img src="assets/rounded-badges/open-source-pypi.svg" width="36" height="36" alt="PyPI Warehouse repository"></a><br>PyPI Warehouse</td>
       <td>Improved PyPI documentation covering organization accounts, API token authentication, Twine credential handling, keyring integration, and Trusted Publishing.</td>
       <td nowrap width="142"><a href="https://github.com/pypi/warehouse/pull/20346"><img src="assets/profile-text-links/pr-20346.svg" width="59" height="20" alt="#20346"></a>&#8288;&nbsp;&#8288;<a href="https://github.com/pypi/warehouse/pull/20352"><img src="assets/profile-text-links/pr-20352.svg" width="59" height="20" alt="#20352"></a></td>
-      <td nowrap width="142">-</td>
+      <td nowrap width="142"><a href="https://github.com/pypi/warehouse/pull/21145"><img src="assets/profile-text-links/pr-21145.svg" width="59" height="20" alt="#21145"></a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/OWASP/CheatSheetSeries"><img src="assets/rounded-badges/open-source-owasp.svg" width="36" height="36" alt="OWASP Cheat Sheet Series repository"></a><br>OWASP Cheat Sheet Series</td>
