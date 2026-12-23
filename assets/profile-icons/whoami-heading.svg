@@ -13,5 +13,5 @@
     <rect class="typing-window" x="8" width="106" height="30"/>
   </clipPath>
 
-  <text clip-path="url(#command-clip)" x="8" textLength="106" lengthAdjust="spacingAndGlyphs" y="21" fill="#a4d4da" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22" font-weight="700">$ whoami</text>
+  <text clip-path="url(#command-clip)" x="8" textLength="106" lengthAdjust="spacingAndGlyphs" y="21" fill="#ffb18d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22" font-weight="700">$ whoami</text>
 </svg>

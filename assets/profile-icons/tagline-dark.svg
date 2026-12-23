@@ -52,7 +52,7 @@
   </rect>
 </clipPath>
 </defs>
-<g font-family="JetBrains Mono, monospace" fill="#a4d4da" font-size="22">
+<g font-family="JetBrains Mono, monospace" fill="#ffb18d" font-size="22">
   <g id="phase-0" visibility="visible">
     <animate attributeName="visibility" values="visible;hidden;hidden;visible" keyTimes="0;0.33333333;0.66666667;1"
       calcMode="discrete" dur="17.4s" repeatCount="indefinite"/>
