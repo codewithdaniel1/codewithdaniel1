@@ -1,48 +1,44 @@
-
-      <svg
-        width="854"
-        height="220"
-        xmlns="http://www.w3.org/2000/svg"
-        xmlns:xlink="http://www.w3.org/1999/xlink"
-        style="z-index:1;position:relative"
-        viewBox="0 0 854 220"
-      >
-        <style>
-      .text {   font-size: 72px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 19px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  }
-      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  }
-    </style>
-        <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#0f2027"/><stop offset="50%" stop-color="#203a43"/><stop offset="100%" stop-color="#00e5ff"/>
-              </linearGradient>
-            </defs>
-
-      <g transform="translate(427, 110) scale(1, 1) translate(-427, -110)">
-        <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-              attributeName="d"
-              dur="20s"
-              repeatCount="indefinite"
-              keyTimes="0;0.333;0.667;1"
-              calcmod="spline"
-              keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-              begin="0s"
-              values="M0 0L 0 140Q 213.5 180 427 150T 854 175L 854 0 Z;M0 0L 0 165Q 213.5 180 427 160T 854 150L 854 0 Z;M0 0L 0 185Q 213.5 155 427 185T 854 150L 854 0 Z;M0 0L 0 140Q 213.5 180 427 150T 854 175L 854 0 Z">
-          </animate>
-        </path>
-        <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-            attributeName="d"
-            dur="20s"
-            repeatCount="indefinite"
-            keyTimes="0;0.333;0.667;1"
-            calcmod="spline"
-            keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-            begin="-10s"
-            values="M0 0L 0 155Q 213.5 200 427 170T 854 180L 854 0 Z;M0 0L 0 170Q 213.5 140 427 140T 854 160L 854 0 Z;M0 0L 0 165Q 213.5 145 427 170T 854 185L 854 0 Z;M0 0L 0 155Q 213.5 200 427 170T 854 180L 854 0 Z">
-          </animate>
-        </path>
-      </g>
-         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="38%" class="text" style="fill:#ffffff;" stroke="#none" stroke-width="1" >Daniel</text>
-        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="60%" class="desc" style="fill:#ffffff;">Artificial Intelligence · Quantitative Analytics · Cybersecurity</text>
-      </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="194" viewBox="0 0 854 194" role="img" aria-labelledby="wave-title">
+  <title id="wave-title">Daniel — Artificial Intelligence · Quantitative Analytics · Cybersecurity</title>
+  <style>
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .animated { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="water">
+      <stop stop-color="#111c29"/>
+      <stop offset=".56" stop-color="#16323e"/>
+      <stop offset="1" stop-color="#246974"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#14313c"/>
+      <stop offset="1" stop-color="#245360"/>
+    </linearGradient>
+    <linearGradient id="near">
+      <stop stop-color="#122531"/>
+      <stop offset="1" stop-color="#1d4653"/>
+    </linearGradient>
+    <linearGradient id="glint">
+      <stop stop-color="#94dadc" stop-opacity="0"/>
+      <stop offset=".21" stop-color="#94dadc" stop-opacity=".14"/>
+      <stop offset=".74" stop-color="#94dadc" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#94dadc" stop-opacity=".04"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="854" height="194" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <g >
+      <path fill="url(#water)" d="M0 0H854V163C726 143 651 148 535 160S268 190 147 173Q53 160 0 166Z"/>
+      <path fill="url(#far)" opacity=".63" class="still" d="M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z"/><path fill="url(#far)" opacity=".63" class="animated" d="M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z"><animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z;M0 161C107 172 165 188 289 174S497 151 622 158Q735 165 854 152L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z;M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z;M0 161C107 146 165 172 289 184S497 168 622 146Q735 126 854 165L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z;M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160L854 179C744 166 667 166 557 179S307 199 182 188Q51 169 0 177Z" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/></path>
+      <path fill="url(#near)" opacity=".78" class="still" d="M0 169C99 162 163 191 286 187S476 172 584 168Q734 156 854 175L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z"/><path fill="url(#near)" opacity=".78" class="animated" d="M0 169C99 162 163 191 286 187S476 172 584 168Q734 156 854 175L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z"><animate attributeName="d" dur="15s" repeatCount="indefinite" values="M0 169C99 162 163 191 286 187S476 172 584 168Q734 156 854 175L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z;M0 169C99 175 163 195 286 180S476 168 584 172Q734 172 854 164L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z;M0 169C99 162 163 191 286 187S476 172 584 168Q734 156 854 175L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z;M0 169C99 153 163 180 286 190S476 178 584 162Q734 143 854 183L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z;M0 169C99 162 163 191 286 187S476 172 584 168Q734 156 854 175L854 195C736 181 651 185 542 193S309 206 193 198Q50 185 0 187Z" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/></path>
+      <path fill="none" stroke="url(#glint)" stroke-width="1.2" class="still" d="M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160"/><path fill="none" stroke="url(#glint)" stroke-width="1.2" class="animated" d="M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160"><animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160;M0 161C107 172 165 188 289 174S497 151 622 158Q735 165 854 152;M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160;M0 161C107 146 165 172 289 184S497 168 622 146Q735 126 854 165;M0 161C107 152 165 183 289 180S497 157 622 152Q735 141 854 160" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/></path>
+    </g>
+  <g text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="427" y="99" fill="#f4f8fc" font-size="68" font-weight="750" letter-spacing="-2.5">Daniel</text>
+    <text x="427" y="134" fill="#e0ebef" font-size="18" font-weight="550">Artificial Intelligence · Quantitative Analytics · Cybersecurity</text>
+  </g>
+  </g>
+</svg>

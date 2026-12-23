@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/banner-light.svg"><img src="assets/profile-icons/banner-dark.svg" alt="header" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/banner-light.svg?v=layered-wave"><img src="assets/profile-icons/banner-dark.svg?v=layered-wave" alt="Daniel · Artificial Intelligence · Quantitative Analytics · Cybersecurity" width="100%"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/tagline-light.svg"><img src="assets/profile-icons/tagline-dark.svg" alt="Typing SVG" /></picture>
 
@@ -168,5 +168,5 @@
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light/footer-terminal.svg"><img src="assets/profile-icons/footer-terminal.svg" width="380" height="98" alt=""></picture></p>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/wave-light.svg"><img src="assets/profile-icons/wave-dark.svg" alt="footer" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-icons/wave-light.svg?v=layered-wave"><img src="assets/profile-icons/wave-dark.svg?v=layered-wave" alt="" width="100%"/></picture>
 </div>
